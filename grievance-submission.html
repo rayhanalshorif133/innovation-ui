@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>অভিযোগ প্রতিকার ব্যবস্থা — EARN পোর্টাল</title>
+  <link rel="icon" href="https://ig.earndyd.gov.bd/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          screens: { desktop: "1200px" },
+          colors: {
+            "earn-yellow": { 500: "#fdb913", 900: "#6a4e08" },
+            "ig-yellow": { 50: "#fefae8", 300: "#ffcf33", 500: "#eca306", 700: "#a35605", 900: "#723811" },
+          },
+          fontFamily: {
+            heading: ['"Li Ador Noirrit VR"', '"Hind Siliguri"', '"Noto Sans Bengali"', "sans-serif"],
+            body: ['"Noto Sans Bengali UI"', '"Noto Sans Bengali"', "system-ui", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="font-body text-gray-800 bg-gray-50 min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="bg-white drop-shadow-[0px_1px_1px_rgba(0,0,0,0.08)] sticky top-0 z-50">
+    <div class="px-4 desktop:px-[clamp(16px,6vw,120px)] py-3 flex items-center justify-between gap-4 w-full relative">
+      <div class="flex items-center gap-2.5 sm:gap-3 shrink-0">
+        <a href="https://dyd.gov.bd/" target="_blank" rel="noopener noreferrer">
+          <img src="https://ig.earndyd.gov.bd/dist/images/dyd-logo-full.png" alt="যুব উন্নয়ন অধিদপ্তর" class="h-9 sm:h-10 w-auto">
+        </a>
+        <a href="innovation-grant.html">
+          <img src="https://ig.earndyd.gov.bd/dist/images/svg/logo-header.svg" alt="EARN" class="h-9 sm:h-10 w-auto">
+        </a>
+      </div>
+
+      <nav aria-label="প্রাথমিক নেভিগেশন" class="hidden desktop:flex items-center gap-5">
+        <a href="innovation-grant.html" class="font-bold text-sm text-gray-700 px-2.5 py-1.5 rounded-lg hover:bg-gray-50 hover:text-[#046c4e]">ইনোভেশন গ্রান্ট</a>
+        <a href="grievance-submission.html" aria-current="page" class="font-bold text-sm text-[#046c4e] bg-[#f3faf6] border-b-2 border-[#046c4e] px-2.5 py-1.5 rounded-t-lg">অভিযোগ দাখিল</a>
+        <a href="grievance-tracking.html" class="font-bold text-sm text-gray-700 px-2.5 py-1.5 rounded-lg hover:bg-gray-50 hover:text-[#046c4e]">অভিযোগের অবস্থা জানুন</a>
+      </nav>
+
+      <div class="hidden desktop:flex items-center shrink-0 gap-4">
+        <a href="office-location.html" aria-label="অফিস লোকেশন" class="p-1">
+          <img src="https://ig.earndyd.gov.bd/dist/images/svg/location.svg" alt="" class="size-6">
+        </a>
+        <a href="innovation-grant.html" class="px-4 py-2 rounded-lg bg-[#046c4e] hover:bg-[#035a40] font-bold text-sm text-white">ইনোভেশন গ্রান্ট</a>
+        <a href="https://ims.earndyd.gov.bd" target="_blank" rel="noopener noreferrer" class="border border-[#f5c43d] text-[#5e4708] font-bold text-sm px-5 py-1.5 rounded-lg hover:bg-[#f5c43d] hover:text-black">লগ ইন</a>
+      </div>
+
+      <div class="desktop:hidden flex items-center">
+        <button type="button" data-mobile-menu-toggle aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="মেনু" class="flex items-center justify-center size-10 rounded-full hover:bg-gray-50 cursor-pointer">
+          <img data-icon-open src="https://ig.earndyd.gov.bd/dist/images/svg/hamburger.svg" alt="" class="size-6">
+          <svg data-icon-close class="size-6 hidden" fill="none" stroke="#1f2a37" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+
+      <div id="mobile-nav-drawer" hidden class="desktop:hidden absolute top-full left-0 right-0 bg-white shadow-xl border-t border-gray-100 z-50">
+        <div class="px-5">
+          <a href="innovation-grant.html" class="block py-4 font-bold text-base text-[#434343] border-b border-[#f5f5f5]">ইনোভেশন গ্রান্ট</a>
+          <a href="grievance-submission.html" aria-current="page" class="block py-4 font-bold text-base text-[#046c4e] border-b border-[#f5f5f5]">অভিযোগ দাখিল</a>
+          <a href="grievance-tracking.html" class="block py-4 font-bold text-base text-[#434343] border-b border-[#f5f5f5]">অভিযোগের অবস্থা জানুন</a>
+          <a href="office-location.html" class="block py-4 font-bold text-base text-[#434343]">অফিস লোকেশন</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Form Content -->
+  <main class="flex-1 py-8 sm:py-12 px-4">
+    <div class="mx-auto w-full max-w-[960px]">
+      <!-- Back Heading -->
+      <div class="flex items-center gap-3 mb-6 sm:mb-8">
+        <a href="innovation-grant.html" aria-label="ফিরে যান" class="size-9 rounded-full border border-[#f5c43d] bg-[#fefae8] text-[#723811] hover:bg-[#f5c43d] flex items-center justify-center shrink-0 transition-colors">
+          ←
+        </a>
+        <h1 class="font-heading text-xl sm:text-2xl font-bold text-gray-900">আর্ন (EARN) প্রকল্প অভিযোগ প্রতিকার ব্যবস্থা</h1>
+      </div>
+
+      <!-- Form Card -->
+      <div class="max-w-3xl mx-auto bg-white rounded-2xl shadow-[0px_2px_12px_rgba(0,0,0,0.06)] border border-gray-200/80 p-5 sm:p-8 lg:p-10">
+        <h2 class="font-heading text-lg sm:text-xl font-bold text-gray-900 mb-5">অভিযোগ দাখিল ফরম</h2>
+
+        <!-- Live Result Alert -->
+        <div id="grievance-result" role="status" aria-live="polite" hidden class="mb-6 rounded-xl border border-emerald-300 bg-emerald-50 p-4 text-emerald-950"></div>
+
+        <form id="grievance-form" action="#" method="POST" novalidate class="flex flex-col gap-8">
+          <!-- Anonymous Toggle -->
+          <div class="rounded-xl border border-[#fde68a] bg-[#fefae8] px-4 py-3.5 flex items-center gap-3">
+            <input type="checkbox" id="IsAnonymous" name="IsAnonymous" class="size-5 rounded border-gray-300 cursor-pointer">
+            <label for="IsAnonymous" class="text-sm font-semibold text-gray-900 cursor-pointer select-none">
+              পরিচয় গোপন রেখে অভিযোগ জমা দিন
+            </label>
+          </div>
+
+          <!-- Section 1: Complainant Information -->
+          <section id="complainant-section" class="flex flex-col gap-4">
+            <h3 class="font-heading text-base sm:text-lg font-bold text-gray-900 border-b border-gray-100 pb-2">অভিযোগকারীর তথ্য</h3>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="flex flex-col gap-1.5 sm:col-span-2 sm:w-1/2 sm:pr-2">
+                <label for="FormFilledBy" class="text-sm font-semibold text-gray-800">ফর্ম পূরণকারী <span class="text-red-600">*</span></label>
+                <select id="FormFilledBy" name="FormFilledBy" required data-required-msg="ফর্ম পূরণকারী নির্বাচন করুন।" class="w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5 text-sm">
+                  <option value="">নির্বাচন করুন</option>
+                  <option value="Self">নিজে</option>
+                  <option value="OnBehalf">অন্য ব্যক্তির পক্ষে</option>
+                </select>
+                <p id="FormFilledBy-error" class="hidden text-xs font-medium text-red-600"></p>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="Name" class="text-sm font-semibold text-gray-800">অভিযোগকারীর পূর্ণ নাম <span class="text-red-600">*</span></label>
+                <input type="text" id="Name" name="Name" required autocomplete="name" placeholder="এখানে লিখুন" data-required-msg="অভিযোগকারীর পূর্ণ নাম লিখুন।" class="w-full rounded-lg border border-gray-300 px-3.5 py-2.5 text-sm">
+                <p id="Name-error" class="hidden text-xs font-medium text-red-600"></p>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="Gender" class="text-sm font-semibold text-gray-800">অভিযোগকারীর লিঙ্গ <span class="text-red-600">*</span></label>
+                <select id="Gender" name="Gender" required data-required-msg="লিঙ্গ নির্বাচন করুন।" class="w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5 text-sm">
+                  <option value="">নির্বাচন করুন</option>
+                  <option value="Male">পুরুষ</option>
+                  <option value="Female">নারী</option>
+                  <option value="Other">হিজড়া</option>
+                  <option value="None">বলতে চাই না</option>
+                </select>
+                <p id="Gender-error" class="hidden text-xs font-medium text-red-600"></p>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="Phone" class="text-sm font-semibold text-gray-800">অভিযোগকারীর মোবাইল নম্বর <span class="text-red-600">*</span></label>
+                <input type="tel" id="Phone" name="Phone" required inputmode="numeric" autocomplete="tel-national" placeholder="এখানে লিখুন" data-bd-phone data-required-msg="মোবাইল নম্বর লিখুন।" data-error-msg="সঠিক ১১ অঙ্কের মোবাইল নম্বর লিখুন (০১ দিয়ে শুরু)।" class="w-full rounded-lg border border-gray-300 px-3.5 py-2.5 text-sm">
+                <p id="Phone-error" class="hidden text-xs font-medium text-red-600"></p>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="Email" class="text-sm font-semibold text-gray-800">অভিযোগকারীর ইমেইল (ঐচ্ছিক)</label>
+                <input type="email" id="Email" name="Email" autocomplete="email" placeholder="এখানে লিখুন" data-error-msg="সঠিক ইমেইল ঠিকানা লিখুন।" class="w-full rounded-lg border border-gray-300 px-3.5 py-2.5 text-sm">
+                <p id="Email-error" class="hidden text-xs font-medium text-red-600"></p>
+              </div>
+
+              <div class="flex flex-col gap-1.5 sm:col-span-2">
+                <label for="CurrentAddress" class="text-sm font-semibold text-gray-800">অভিযোগকারীর বর্তমান ঠিকানা <span class="text-red-600">*</span></label>
+                <input type="text" id="CurrentAddress" name="CurrentAddress" required autocomplete="street-address" placeholder="এখানে লিখুন" data-required-msg="বর্তমান ঠিকানা লিখুন।" class="w-full rounded-lg border border-gray-300 px-3.5 py-2.5 text-sm">
+                <p id="CurrentAddress-error" class="hidden text-xs font-medium text-red-600"></p>
+              </div>
+
+              <div class="flex flex-col gap-1.5 sm:col-span-2 sm:w-1/2 sm:pr-2">
+                <label for="ComplainantRoleId" class="text-sm font-semibold text-gray-800">অভিযোগকারীর ভূমিকা <span class="text-red-600">*</span></label>
+                <select id="ComplainantRoleId" name="ComplainantRoleId" required data-required-msg="অভিযোগকারীর ভূমিকা নির্বাচন করুন।" class="w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5 text-sm">
+                  <option value="">নির্বাচন করুন</option>
+                  <option value="214">স্থানীয় বাসিন্দা</option>
+                  <option value="213">প্রকল্প-ক্ষতিগ্রস্ত ব্যক্তি (সুবিধাভোগী)</option>
+                  <option value="215">প্রকল্প কর্মী / কর্মচারী</option>
+                  <option value="247">ঠিকাদার / সরবরাহকারী</option>
+                  <option value="248">এসপি / এসএনএসএ</option>
+                  <option value="249">অন্যান্য</option>
+                </select>
+                <p id="ComplainantRoleId-error" class="hidden text-xs font-medium text-red-600"></p>
+              </div>
+
+              <!-- Consent to contact -->
+              <fieldset class="sm:col-span-2 flex flex-col gap-2 pt-1">
+                <legend class="text-sm font-semibold text-gray-800">যোগাযোগ করা হবে কিনা? <span class="text-red-600">*</span></legend>
+                <div class="flex items-center gap-6">
+                  <div class="flex items-center gap-2">
+                    <input type="radio" id="consentYes" name="ConsentToContact" value="Yes" required data-required-msg="অনুগ্রহ করে হ্যাঁ অথবা না নির্বাচন করুন।" class="size-4 cursor-pointer">
+                    <label for="consentYes" class="text-sm text-gray-800 cursor-pointer">হ্যাঁ</label>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <input type="radio" id="consentNo" name="ConsentToContact" value="No" required class="size-4 cursor-pointer">
+                    <label for="consentNo" class="text-sm text-gray-800 cursor-pointer">না</label>
+                  </div>
+                </div>
+                <p id="ConsentToContact-error" class="hidden text-xs font-medium text-red-600"></p>
+              </fieldset>
+
+              <!-- Preferred Channels (shown when Yes) -->
+              <fieldset id="preferred-channels" hidden class="sm:col-span-2 rounded-xl bg-gray-50 border border-gray-200 p-4 flex flex-col gap-2">
+                <legend class="text-xs font-bold text-gray-700 px-1">যোগাযোগের পছন্দের মাধ্যম</legend>
+                <div class="flex flex-wrap items-center gap-5">
+                  <div class="flex items-center gap-2">
+                    <input type="checkbox" id="chSms" name="PreferredContactChannels" value="SMS" class="size-4 cursor-pointer">
+                    <label for="chSms" class="text-sm text-gray-700 cursor-pointer">এসএমএস</label>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <input type="checkbox" id="chCall" name="PreferredContactChannels" value="Phone" class="size-4 cursor-pointer">
+                    <label for="chCall" class="text-sm text-gray-700 cursor-pointer">ফোন কল</label>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <input type="checkbox" id="chEmail" name="PreferredContactChannels" value="Email" class="size-4 cursor-pointer">
+                    <label for="chEmail" class="text-sm text-gray-700 cursor-pointer">ইমেইল</label>
+                  </div>
+                </div>
+              </fieldset>
+            </div>
+          </section>
+
+          <!-- Section 2: Accused Person / Organization Address -->
+          <section class="flex flex-col gap-4">
+            <h3 class="font-heading text-base sm:text-lg font-bold text-gray-900 border-b border-gray-100 pb-2">অভিযুক্ত ব্যক্তি/প্রতিষ্ঠানের ঠিকানা</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="flex flex-col gap-1.5">
+                <label for="DivisionId" class="text-sm font-semibold text-gray-800">বিভাগ <span class="text-red-600">*</span></label>
+                <select id="DivisionId" name="DivisionId" required data-required-msg="বিভাগ নির্বাচন করুন।" class="w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5 text-sm">
+                  <option value="">নির্বাচন করুন</option>
+                  <option value="2">বরিশাল</option>
+                  <option value="3">চট্টগ্রাম</option>
+                  <option value="4">ঢাকা</option>
+                  <option value="5">খুলনা</option>
+                  <option value="6">ময়মনসিংহ</option>
+                  <option value="7">রাজশাহী</option>
+                  <option value="8">রংপুর</option>
+                  <option value="9">সিলেট</option>
+                </select>
+                <p id="DivisionId-error" class="hidden text-xs font-medium text-red-600"></p>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="DistrictId" class="text-sm font-semibold text-gray-800">জেলা <span class="text-red-600">*</span></label>
+                <select id="DistrictId" name="DistrictId" required data-required-msg="জেলা নির্বাচন করুন।" class="w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5 text-sm">
+                  <option value="">নির্বাচন করুন</option>
+                </select>
+                <p id="DistrictId-error" class="hidden text-xs font-medium text-red-600"></p>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="UpazilaId" class="text-sm font-semibold text-gray-800">উপজেলা/থানা <span class="text-red-600">*</span></label>
+                <select id="UpazilaId" name="UpazilaId" required data-required-msg="উপজেলা/থানা নির্বাচন করুন।" class="w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5 text-sm">
+                  <option value="">নির্বাচন করুন</option>
+                </select>
+                <p id="UpazilaId-error" class="hidden text-xs font-medium text-red-600"></p>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="AccusedLocationId" class="text-sm font-semibold text-gray-800">ইউনিয়ন/পৌরওয়ার্ড <span class="text-red-600">*</span></label>
+                <select id="AccusedLocationId" name="AccusedLocationId" required data-required-msg="ইউনিয়ন/পৌরওয়ার্ড নির্বাচন করুন।" class="w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5 text-sm">
+                  <option value="">নির্বাচন করুন</option>
+                </select>
+                <p id="AccusedLocationId-error" class="hidden text-xs font-medium text-red-600"></p>
+              </div>
+
+              <div class="flex flex-col gap-1.5 sm:col-span-2 sm:w-1/2 sm:pr-2">
+                <label for="AccusedVltcId" class="text-sm font-semibold text-gray-800">ভিএলটিসি (ঐচ্ছিক)</label>
+                <select id="AccusedVltcId" name="AccusedVltcId" class="w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5 text-sm">
+                  <option value="">নির্বাচন করুন</option>
+                  <option value="vltc-1">উপজেলা যুব প্রশিক্ষণ কেন্দ্র (VLTC)</option>
+                  <option value="vltc-2">কমিউনিটি লার্নিং সেন্টার</option>
+                </select>
+              </div>
+            </div>
+          </section>
+
+          <!-- Section 3: Grievance Details -->
+          <section class="flex flex-col gap-4">
+            <h3 class="font-heading text-base sm:text-lg font-bold text-gray-900 border-b border-gray-100 pb-2">অভিযোগের বিবরণ</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="flex flex-col gap-1.5">
+                <label for="CategoryId" class="text-sm font-semibold text-gray-800">অভিযোগের ধরণ <span class="text-red-600">*</span></label>
+                <select id="CategoryId" name="CategoryId" required data-required-msg="অভিযোগের ধরণ নির্বাচন করুন।" class="w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5 text-sm">
+                  <option value="">নির্বাচন করুন</option>
+                  <option value="205">সুবিধাভোগী নির্বাচন</option>
+                  <option value="206">প্রশিক্ষণ কেন্দ্রের মান</option>
+                  <option value="207">সিড ফান্ডিং / উদ্যোগী মূলধন বিতরণে বিলম্ব</option>
+                  <option value="208">পেশাগত স্বাস্থ্য ও নিরাপত্তা</option>
+                  <option value="209">পরিবেশগত প্রভাব ও বর্জ্য ব্যবস্থাপনা</option>
+                  <option value="210">বৈষম্য</option>
+                  <option value="211">কর্মীদের আচরণ / অসদাচরণ</option>
+                  <option value="212">যৌন শোষণ, নির্যাতন ও হয়রানি (SEA/SH)</option>
+                  <option value="250">প্রতারণামূলক</option>
+                  <option value="216">অন্যান্য</option>
+                </select>
+                <p id="CategoryId-error" class="hidden text-xs font-medium text-red-600"></p>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="IncidentDate" class="text-sm font-semibold text-gray-800">ঘটনার তারিখ (ঐচ্ছিক)</label>
+                <input type="date" id="IncidentDate" name="IncidentDate" class="w-full rounded-lg border border-gray-300 px-3.5 py-2.5 text-sm">
+              </div>
+
+              <div class="flex flex-col gap-1.5 sm:col-span-2">
+                <label for="Description" class="text-sm font-semibold text-gray-800">অভিযোগের বিস্তারিত বিবরণ <span class="text-red-600">*</span></label>
+                <textarea
+                  id="Description"
+                  name="Description"
+                  rows="5"
+                  maxlength="2000"
+                  required
+                  placeholder="এখানে লিখুন"
+                  aria-describedby="Description-hint Description-error"
+                  data-required-msg="অভিযোগের বিস্তারিত বিবরণ লিখুন।"
+                  class="w-full rounded-lg border border-gray-300 px-3.5 py-2.5 text-sm resize-y"
+                ></textarea>
+                <div class="flex items-center justify-between text-xs text-gray-500">
+                  <span id="Description-hint">তারিখ, সময়, স্থান এবং সংশ্লিষ্ট ব্যক্তিদের তথ্যসহ বিবরণ দিন</span>
+                  <span id="Description-count">0/2000</span>
+                </div>
+                <p id="Description-error" class="hidden text-xs font-medium text-red-600"></p>
+              </div>
+
+              <div class="flex flex-col gap-1.5 sm:col-span-2">
+                <label for="ExpectedResolution" class="text-sm font-semibold text-gray-800">আপনার প্রত্যাশিত সমাধান (ঐচ্ছিক)</label>
+                <textarea
+                  id="ExpectedResolution"
+                  name="ExpectedResolution"
+                  rows="3"
+                  maxlength="1000"
+                  placeholder="এখানে লিখুন"
+                  class="w-full rounded-lg border border-gray-300 px-3.5 py-2.5 text-sm resize-y"
+                ></textarea>
+                <div class="flex justify-end text-xs text-gray-500">
+                  <span id="ExpectedResolution-count">0/1000</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Section 4: Evidence Attachments -->
+          <section class="flex flex-col gap-3">
+            <h3 class="font-heading text-base sm:text-lg font-bold text-gray-900 border-b border-gray-100 pb-2">প্রমাণাদি সংযুক্তকরণ</h3>
+            <div class="flex flex-col gap-1.5">
+              <label for="Attachments" class="text-sm font-semibold text-gray-800">নথি/ছবি/ভিডিও আপলোড (ঐচ্ছিক)</label>
+              <input
+                type="file"
+                id="Attachments"
+                name="Attachments"
+                multiple
+                accept=".pdf,.jpg,.jpeg,.png,.mp4"
+                aria-describedby="Attachments-hint"
+                class="w-full rounded-lg border border-gray-300 bg-white p-2 text-sm file:mr-4 file:rounded-md file:border-0 file:bg-[#fdb913] file:px-4 file:py-2 file:text-xs file:font-bold file:text-black hover:file:bg-[#e5a50a] cursor-pointer"
+              >
+              <p id="Attachments-hint" class="text-xs text-gray-500">সর্বোচ্চ ৫টি ফাইল (PDF, JPG, PNG, MP4), প্রতিটি সর্বোচ্চ ১০ এমবি।</p>
+              <p id="Attachments-list" class="text-xs text-[#046c4e] font-medium"></p>
+            </div>
+          </section>
+
+          <!-- Submit Button -->
+          <div class="flex justify-center pt-2">
+            <button
+              type="submit"
+              class="inline-flex items-center justify-center rounded-lg bg-earn-yellow-500 hover:bg-[#e5a50a] px-8 py-3 text-base font-bold text-black shadow-sm transition-colors cursor-pointer min-h-[48px]"
+            >
+              অভিযোগ জমা দিন
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="earn-footer border-t border-gray-200">
+    <div class="earn-footer-bottom">
+      <div class="mx-auto w-full max-w-[1188px] px-4 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-gray-600">
+        <p>© ২০২৬ EARN প্রকল্প, যুব উন্নয়ন অধিদপ্তর, যুব ও ক্রীড়া মন্ত্রণালয়। সর্বস্বত্ব সংরক্ষিত</p>
+        <div class="flex flex-wrap items-center gap-4 sm:gap-6">
+          <a href="terms-and-conditions.html" class="hover:text-[#046c4e] hover:underline">শর্তাবলি</a>
+          <a href="security-advice.html" class="hover:text-[#046c4e] hover:underline">নিরাপত্তা পরামর্শ</a>
+          <a href="privacy-notice.html" class="hover:text-[#046c4e] hover:underline">প্রাইভেসি নোটিশ</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/portal.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // Anonymous toggle hides complainant section
+      const anonCb = document.getElementById("IsAnonymous");
+      const compSec = document.getElementById("complainant-section");
+      anonCb.addEventListener("change", () => {
+        compSec.hidden = anonCb.checked;
+      });
+
+      // Consent radio reveals preferred channels
+      const prefBox = document.getElementById("preferred-channels");
+      document.querySelectorAll('input[name="ConsentToContact"]').forEach((r) => {
+        r.addEventListener("change", () => {
+          prefBox.hidden = document.getElementById("consentYes").checked !== true;
+        });
+      });
+
+      // Cascading Division -> District -> Upazila -> Union
+      const GEO = {
+        "2": { "বরিশাল": ["বরিশাল সদর", "বাকেরগঞ্জ"], "ভোলা": ["মনপুরা", "চরফ্যাশন"] },
+        "3": { "চট্টগ্রাম": ["সন্দ্বীপ", "সীতাকুণ্ড"], "বান্দরবান": ["আলীকদম", "লামা"], "কক্সবাজার": ["উখিয়া", "টেকনাফ"] },
+        "4": { "ঢাকা": ["সাভার", "ধামরাই"], "কিশোরগঞ্জ": ["ইটনা", "মিঠামইন"], "গাজীপুর": ["কালিয়াকৈর", "শ্রীপুর"] },
+        "5": { "খুলনা": ["কয়রা", "দাকোপ"], "বাগেরহাট": ["মোরেলগঞ্জ", "শরণখোলা"], "সাতক্ষীরা": ["শ্যামনগর", "আশাশুনি"] },
+        "6": { "জামালপুর": ["দেওয়ানগঞ্জ", "ইসলামপুর"], "নেত্রকোণা": ["খালিয়াজুরী", "দুর্গাপুর"] },
+        "7": { "রাজশাহী": ["গোদাগাড়ী", "বাগমারা"], "সিরাজগঞ্জ": ["চৌহালী", "কাজিপুর"] },
+        "8": { "কুড়িগ্রাম": ["চিলমারী", "রৌমারী"], "গাইবান্ধা": ["ফুলছড়ি", "সুন্দরগঞ্জ"] },
+        "9": { "সুনামগঞ্জ": ["তাহিরপুর", "ধর্মপাশা"], "মৌলভীবাজার": ["কমলগঞ্জ", "শ্রীমঙ্গল"] },
+      };
+
+      const divSel = document.getElementById("DivisionId");
+      const distSel = document.getElementById("DistrictId");
+      const upzSel = document.getElementById("UpazilaId");
+      const uniSel = document.getElementById("AccusedLocationId");
+
+      const resetSelect = (el) => { el.innerHTML = '<option value="">নির্বাচন করুন</option>'; };
+
+      divSel.addEventListener("change", () => {
+        resetSelect(distSel); resetSelect(upzSel); resetSelect(uniSel);
+        const dists = GEO[divSel.value] || {};
+        Object.keys(dists).forEach((d) => {
+          distSel.add(new Option(d, d));
+        });
+      });
+
+      distSel.addEventListener("change", () => {
+        resetSelect(upzSel); resetSelect(uniSel);
+        const upzs = (GEO[divSel.value] || {})[distSel.value] || [];
+        upzs.forEach((u) => upzSel.add(new Option(u, u)));
+      });
+
+      upzSel.addEventListener("change", () => {
+        resetSelect(uniSel);
+        if (!upzSel.value) return;
+        ["১ নং ইউনিয়ন", "২ নং ইউনিয়ন", "সদর পৌরসভা"].forEach((w) => uniSel.add(new Option(w, w)));
+      });
+
+      // Live character counters
+      const bindCounter = (id, max) => {
+        const el = document.getElementById(id);
+        const counter = document.getElementById(id + "-count");
+        el.addEventListener("input", () => { counter.textContent = `${el.value.length}/${max}`; });
+      };
+      bindCounter("Description", 2000);
+      bindCounter("ExpectedResolution", 1000);
+
+      // File upload count check
+      const fileInput = document.getElementById("Attachments");
+      const fileList = document.getElementById("Attachments-list");
+      fileInput.addEventListener("change", () => {
+        const files = Array.from(fileInput.files || []);
+        if (files.length > 5) {
+          fileList.textContent = "সর্বোচ্চ ৫টি ফাইল নির্বাচন করা যাবে।";
+          fileList.classList.add("text-red-600");
+        } else {
+          fileList.classList.remove("text-red-600");
+          fileList.textContent = files.length ? `নির্বাচিত ফাইল (${files.length}): ${files.map((f) => f.name).join(", ")}` : "";
+        }
+      });
+
+      // Accessible form submission
+      const form = document.getElementById("grievance-form");
+      const resultBox = document.getElementById("grievance-result");
+      window.bindAccessibleForm(form, () => {
+        const caseId = "GRM-2026-" + Math.floor(10000 + Math.random() * 90000);
+        resultBox.innerHTML = `
+          <p class="font-bold text-base">✓ আপনার অভিযোগ সফলভাবে গৃহীত হয়েছে (ডেমো প্রিভিউ)</p>
+          <p class="text-sm mt-1">কেস আইডি: <code class="font-mono font-bold bg-white px-2 py-0.5 rounded border border-emerald-300">${caseId}</code></p>
+          <p class="text-xs mt-1.5">এই কেস আইডি সংরক্ষণ করুন এবং <a href="grievance-tracking.html" class="underline font-bold">অভিযোগের অবস্থা জানুন</a> পেজ থেকে অগ্রগতি দেখুন।</p>
+        `;
+        resultBox.hidden = false;
+        resultBox.scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ইনোভেশন গ্রান্ট ২০২৬ — EARN পোর্টাল</title>
+  <meta name="description" content="যুব উন্নয়ন অধিদপ্তরের আওতায় বাস্তবায়নাধীন EARN প্রকল্পের ইনোভেশন গ্র্যান্ট ২০২৬ — NEET যুবদের কর্মসংস্থান ও উদ্যোক্তা উন্নয়নের লক্ষ্যে উন্মুক্ত ও প্রতিযোগিতামূলক অনুদান।">
+  <link rel="icon" href="https://ig.earndyd.gov.bd/favicon.ico">
+
+  <!-- Fallback Google Fonts for Bengali typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          screens: {
+            desktop: "1200px",
+          },
+          colors: {
+            "earn-yellow": {
+              500: "#fdb913",
+              900: "#6a4e08",
+            },
+            "ig-yellow": {
+              50: "#fefae8",
+              300: "#ffcf33",
+              500: "#eca306",
+              700: "#a35605",
+              900: "#723811",
+            },
+          },
+          fontFamily: {
+            heading: ['"Li Ador Noirrit VR"', '"Hind Siliguri"', '"Noto Sans Bengali"', "sans-serif"],
+            body: ['"Noto Sans Bengali UI"', '"Noto Sans Bengali"', "system-ui", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="font-body text-gray-800 bg-[#f3faf6] ig-landing min-h-screen flex flex-col">
+
+  <!-- Skip to Main Content -->
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:rounded-lg focus:bg-[#046c4e] focus:px-4 focus:py-2 focus:text-white focus:font-bold">
+    মূল কন্টেন্টে যান
+  </a>
+
+  <!-- ======================================================================
+       Sticky Header / Navbar
+       ====================================================================== -->
+  <header class="bg-white drop-shadow-[0px_1px_1px_rgba(0,0,0,0.08)] sticky top-0 z-50">
+    <div class="px-4 desktop:px-[clamp(16px,6vw,120px)] py-3 flex items-center justify-between gap-4 w-full relative">
+
+      <!-- Left Logos -->
+      <div class="flex items-center gap-2.5 sm:gap-3 shrink-0">
+        <a href="https://dyd.gov.bd/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2">
+          <img src="https://ig.earndyd.gov.bd/dist/images/dyd-logo-full.png" alt="যুব উন্নয়ন অধিদপ্তর" class="h-9 sm:h-10 w-auto">
+        </a>
+        <a href="innovation-grant.html" aria-current="page" class="flex items-center">
+          <img src="https://ig.earndyd.gov.bd/dist/images/svg/logo-header.svg" alt="EARN" class="h-9 sm:h-10 w-auto">
+        </a>
+      </div>
+
+      <!-- Center Desktop Nav -->
+      <nav aria-label="প্রাথমিক নেভিগেশন" class="hidden desktop:flex items-center gap-6">
+        <a href="proposal-registration.html" data-i18n="nav_submit" class="font-body font-bold text-sm text-gray-700 px-2.5 py-1.5 rounded-lg hover:bg-gray-50 hover:text-earn-yellow-500 transition-colors">
+          প্রস্তাবনা জমা দিন
+        </a>
+        <div class="w-px h-6 bg-gray-200" aria-hidden="true"></div>
+        <a href="proposal-tracking.html" data-i18n="nav_track" class="font-body font-bold text-sm text-gray-700 px-2.5 py-1.5 rounded-lg hover:bg-gray-50 hover:text-earn-yellow-500 transition-colors">
+          প্রস্তাবনা ট্র্যাকিং
+        </a>
+      </nav>
+
+      <!-- Right Desktop Controls -->
+      <div class="hidden desktop:flex items-center shrink-0 gap-4 xl:gap-5">
+        <button type="button" class="text-[#1f2a37] hover:text-gray-500 cursor-pointer p-1 rounded-md" aria-label="অনুসন্ধান">
+          <img src="https://ig.earndyd.gov.bd/dist/images/svg/search.svg" alt="" class="size-6">
+        </button>
+
+        <a href="office-location.html" class="text-[#1f2a37] hover:text-gray-500 p-1 rounded-md" aria-label="অফিস লোকেশন" title="অফিস লোকেশন">
+          <img src="https://ig.earndyd.gov.bd/dist/images/svg/location.svg" alt="" class="size-6">
+        </a>
+
+        <button type="button" data-lang-toggle class="font-body flex items-center gap-2 font-medium text-sm text-[#1f2a37] hover:text-earn-yellow-500 transition-colors cursor-pointer">
+          <img src="https://ig.earndyd.gov.bd/dist/images/svg/lang-switch.svg" alt="" class="size-5">
+          <span data-lang-label>ENGLISH</span>
+        </button>
+
+        <!-- GRM Dropdown -->
+        <div class="relative" data-dropdown-root>
+          <button
+            type="button"
+            data-dropdown-trigger
+            aria-expanded="false"
+            aria-controls="desktop-grm-menu"
+            class="font-body flex items-center gap-2 px-4 pt-[10px] pb-[8px] rounded-lg whitespace-nowrap bg-[#f5c43d] hover:bg-[#e5b32a] font-bold text-sm text-black transition-colors cursor-pointer"
+          >
+            <span class="leading-none" data-i18n="nav_grm">অভিযোগ প্রতিকার</span>
+            <svg data-chevron class="size-3 shrink-0 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div
+            id="desktop-grm-menu"
+            hidden
+            class="absolute top-full right-0 mt-2 w-max min-w-[210px] bg-white rounded-lg shadow-[0_8px_24px_rgba(0,0,0,0.12),0_0_8px_rgba(0,0,0,0.06)] border border-gray-100 z-50 overflow-hidden"
+          >
+            <a href="https://ig.earndyd.gov.bd/files/SoP%20of%20the%20GRM%20At%20a%20Glance.pdf" target="_blank" rel="noopener noreferrer" data-i18n="grm_sop" class="block px-4 py-3 text-sm font-medium text-gray-700 hover:bg-gray-50 border-b border-gray-100 whitespace-nowrap">
+              একনজরে কার্যপদ্ধতি
+            </a>
+            <a href="grievance-submission.html" data-i18n="grm_submit" class="block px-4 py-3 text-sm font-medium text-gray-700 hover:bg-gray-50 border-b border-gray-100 whitespace-nowrap">
+              অভিযোগ দাখিল
+            </a>
+            <a href="grievance-tracking.html" data-i18n="grm_track" class="block px-4 py-3 text-sm font-medium text-gray-700 hover:bg-gray-50 whitespace-nowrap">
+              অভিযোগের অবস্থা জানুন
+            </a>
+          </div>
+        </div>
+
+        <a href="https://www.earndyd.gov.bd/" target="_blank" rel="noopener noreferrer" data-i18n="nav_portal" class="font-body flex items-center gap-2 px-4 py-2 rounded-lg whitespace-nowrap bg-[#046c4e] hover:bg-[#035a40] font-bold text-sm text-white transition-colors">
+          EARN পোর্টাল
+        </a>
+
+        <a href="https://ims.earndyd.gov.bd" target="_blank" rel="noopener noreferrer" data-i18n="nav_login" class="font-body inline-flex items-center justify-center border border-[#f5c43d] text-[#5e4708] font-bold text-sm px-5 py-1.5 rounded-lg whitespace-nowrap hover:bg-[#f5c43d] hover:text-black transition-colors">
+          লগ ইন
+        </a>
+      </div>
+
+      <!-- Mobile Header Controls -->
+      <div class="desktop:hidden flex items-center gap-1">
+        <button type="button" class="flex items-center justify-center size-10 rounded-full hover:bg-gray-50 text-[#1f2a37] cursor-pointer" aria-label="অনুসন্ধান">
+          <img src="https://ig.earndyd.gov.bd/dist/images/svg/search.svg" alt="" class="size-5">
+        </button>
+
+        <button
+          type="button"
+          data-mobile-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          aria-label="মেনু"
+          class="flex items-center justify-center size-10 rounded-full hover:bg-gray-50 cursor-pointer"
+        >
+          <img data-icon-open src="https://ig.earndyd.gov.bd/dist/images/svg/hamburger.svg" alt="" class="size-6">
+          <svg data-icon-close class="size-6 hidden" fill="none" stroke="#1f2a37" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav-drawer" hidden class="desktop:hidden absolute top-full left-0 right-0 bg-white shadow-xl border-t border-gray-100 z-50 max-h-[82dvh] overflow-y-auto">
+        <div class="px-5 sm:px-6">
+          <a href="proposal-registration.html" data-i18n="nav_submit" class="font-body w-full flex items-center py-4 font-bold text-base text-[#434343] border-b border-[#f5f5f5] hover:text-[#046c4e]">
+            প্রস্তাবনা জমা দিন
+          </a>
+          <a href="proposal-tracking.html" data-i18n="nav_track" class="font-body w-full flex items-center py-4 font-bold text-base text-[#434343] border-b border-[#f5f5f5] hover:text-[#046c4e]">
+            প্রস্তাবনা ট্র্যাকিং
+          </a>
+          <a href="office-location.html" class="font-body flex items-center justify-between py-4 border-b border-[#f5f5f5] font-bold text-base text-[#434343] hover:text-[#046c4e]">
+            <span data-i18n="nav_location">লোকেশন</span>
+            <img src="https://ig.earndyd.gov.bd/dist/images/svg/location.svg" alt="" class="size-6 shrink-0">
+          </a>
+          <div class="flex items-center justify-between py-4 border-b border-[#f5f5f5]">
+            <span class="font-body font-bold text-base text-[#434343]" data-i18n="nav_change_lang">ভাষা পরিবর্তন</span>
+            <button type="button" data-lang-toggle class="font-body inline-flex items-center gap-2 h-10 px-2 rounded-lg font-medium text-sm text-[#1f2a37] hover:text-earn-yellow-500 transition-colors cursor-pointer">
+              <img src="https://ig.earndyd.gov.bd/dist/images/svg/lang-switch.svg" alt="" class="size-5">
+              <span data-lang-label>ENGLISH</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-3 px-5 sm:px-6 pt-3 pb-5">
+          <div class="relative w-full" data-dropdown-root>
+            <button
+              type="button"
+              data-dropdown-trigger
+              aria-expanded="false"
+              aria-controls="mobile-grm-menu"
+              class="font-body w-full flex items-center justify-center gap-2 h-11 rounded-lg bg-[#eca306] hover:bg-[#d89304] font-bold text-sm text-black transition-colors cursor-pointer"
+            >
+              <span class="leading-none" data-i18n="nav_grm">অভিযোগ প্রতিকার</span>
+              <svg data-chevron class="size-3 shrink-0 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </button>
+            <div id="mobile-grm-menu" hidden class="mt-2 bg-gray-50 rounded-lg border border-gray-200 overflow-hidden">
+              <a href="https://ig.earndyd.gov.bd/files/SoP%20of%20the%20GRM%20At%20a%20Glance.pdf" target="_blank" rel="noopener noreferrer" data-i18n="grm_sop" class="block px-4 py-3 text-sm font-medium text-gray-700 hover:bg-white border-b border-gray-200">
+                একনজরে কার্যপদ্ধতি
+              </a>
+              <a href="grievance-submission.html" data-i18n="grm_submit" class="block px-4 py-3 text-sm font-medium text-gray-700 hover:bg-white border-b border-gray-200">
+                অভিযোগ দাখিল
+              </a>
+              <a href="grievance-tracking.html" data-i18n="grm_track" class="block px-4 py-3 text-sm font-medium text-gray-700 hover:bg-white">
+                অভিযোগের অবস্থা জানুন
+              </a>
+            </div>
+          </div>
+
+          <a href="https://www.earndyd.gov.bd/" target="_blank" rel="noopener noreferrer" data-i18n="nav_portal" class="font-body w-full flex items-center justify-center h-11 rounded-lg font-bold text-sm text-white bg-[#046c4e] hover:bg-[#035a40]">
+            EARN পোর্টাল
+          </a>
+
+          <a href="https://ims.earndyd.gov.bd" target="_blank" rel="noopener noreferrer" data-i18n="nav_login" class="font-body w-full inline-flex items-center justify-center border border-[#eca306] text-[#723811] font-bold text-sm h-11 rounded-lg hover:bg-[#eca306] hover:text-black transition-colors">
+            লগ ইন
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================================================================
+       Top Red Warning / Notice Bar
+       ====================================================================== -->
+  <div role="region" aria-label="জরুরি সতর্কতা" class="bg-[#9b2a24] text-white text-[13px] sm:text-[14.5px] leading-relaxed font-semibold text-center px-4 py-2.5">
+    <p class="max-w-[1188px] mx-auto" data-i18n-html="notice_bar">
+      <span aria-hidden="true">⚠</span> সতর্কতা: IG প্রস্তাব দাখিল সম্পূর্ণ অনলাইনে ও বিনামূল্যে। কারিগরি সহায়তা: হেল্পলাইন <a href="tel:09606777788" class="underline decoration-white/60 hover:decoration-white">09606777788</a> · WhatsApp 01713239003 (শুধু বার্তা/Message) · অভিযোগ: দুদক 106 বা <a href="grievance-submission.html" class="underline hover:text-amber-200">EARN পোর্টাল</a>। <a href="https://ig.earndyd.gov.bd/media/tpkklt2r/ig-no-payment-notice-2026-11-22.pdf" target="_blank" rel="noopener noreferrer" class="underline hover:text-amber-200 whitespace-nowrap">বিস্তারিত →</a>
+    </p>
+  </div>
+
+  <!-- ======================================================================
+       Main Content
+       ====================================================================== -->
+  <main id="main-content" class="flex-1">
+
+    <!-- SECTION 1: HERO -->
+    <section class="ig-hero pt-10 pb-20 sm:pt-14 sm:pb-24 desktop:pt-16 desktop:pb-32 text-white">
+      <div class="relative z-10 mx-auto w-full max-w-[1188px] px-4 grid items-center gap-10 desktop:grid-cols-[minmax(0,567px)_minmax(0,544px)] desktop:justify-between">
+
+        <!-- Hero Left Column -->
+        <div class="flex flex-col items-start gap-5 sm:gap-6">
+          <!-- Status Badge -->
+          <div class="ig-badge inline-flex items-center gap-2.5 rounded-full px-4 py-1.5 text-xs sm:text-sm font-semibold">
+            <span class="size-2 rounded-full bg-[#bef264] shrink-0" aria-hidden="true"></span>
+            <span data-i18n="hero_badge">প্রস্তাব আহ্বান চলছে (১০ নভেম্বর ২০২৬ – ১৫ ডিসেম্বর ২০২৬)</span>
+          </div>
+
+          <!-- Heading -->
+          <h1 class="font-heading text-[32px] sm:text-[42px] desktop:text-[48px] font-bold leading-[1.2] tracking-tight">
+            <span class="block text-white" data-i18n="hero_h1_line1">উদ্ভাবনী উদ্যোগে গড়ুন</span>
+            <span class="block ig-mint-text mt-1" data-i18n="hero_h1_line2">আগামীর যুব কর্মসংস্থান</span>
+          </h1>
+
+          <!-- Subtitle -->
+          <p class="text-[15px] sm:text-base leading-[1.7] text-[#cbfae5]" data-i18n="hero_desc">
+            যুব উন্নয়ন অধিদপ্তরের আওতায় বাস্তবায়নাধীন EARN প্রকল্পের “ইনোভেশন গ্র্যান্ট বাস্তবায়ন নীতিমালা ২০২৬” অনুসারে শিক্ষা, কর্মসংস্থান বা প্রশিক্ষণে নেই (NEET) এমন যুবক ও যুব নারীদের মজুরিভিত্তিক কর্মসংস্থান ও উদ্যোক্তা উন্নয়নের লক্ষ্যে উন্মুক্ত ও প্রতিযোগিতামূলক অনুদান।
+          </p>
+
+          <!-- 2 Hero Stat Cards -->
+          <div class="grid w-full grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+            <div class="ig-stat rounded-xl px-5 py-4 flex flex-col gap-1">
+              <div class="font-heading text-xl sm:text-[22px] font-bold text-[#bef264]" data-i18n="stat1_val">২ – ৫ কোটি টাকা</div>
+              <div class="text-[13.5px] leading-snug text-[#def7ec]" data-i18n-html="stat1_label">
+                প্রতি প্রস্তাবের বাজেটসীমা :<br>১,১৭৫ – ২,৯৫০ যুব
+              </div>
+            </div>
+            <div class="ig-stat rounded-xl px-5 py-4 flex flex-col gap-1">
+              <div class="font-heading text-xl sm:text-[22px] font-bold text-[#bef264]" data-i18n="stat2_val">২৫,০০০ NEET যুব</div>
+              <div class="text-[13.5px] leading-snug text-[#def7ec]" data-i18n-html="stat2_label">
+                সম্মিলিত লক্ষ্যমাত্রা :<br>ন্যূনতম ১৫,০০০ বা ৬০% নারী
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Column: Floating Submission Window Timer Card -->
+        <div class="ig-float w-full">
+          <div class="ig-timer-card rounded-2xl p-5 sm:p-8 flex flex-col gap-5">
+            <!-- Card Header -->
+            <div class="flex items-center gap-2.5">
+              <span class="flex size-8 items-center justify-center rounded-full bg-white text-[#0a391d] shrink-0" aria-hidden="true">
+                <svg class="size-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2m6-2a10 10 0 11-20 0 10 10 0 0120 0z"></path>
+                </svg>
+              </span>
+              <h2 class="font-heading text-xl sm:text-2xl font-bold text-white" data-i18n="timer_title">প্রস্তাব দাখিলের সময়</h2>
+            </div>
+
+            <!-- Deadline Pill -->
+            <div class="ig-deadline rounded-full px-4 py-2.5 text-center text-sm sm:text-[15px] font-bold text-[#bef264]">
+              <span data-i18n="timer_deadline">ডেডলাইন: ১৫ ডিসেম্বর ২০২৬, বিকাল ৫:০০টা</span>
+            </div>
+
+            <!-- 3 Countdown Tiles -->
+            <div class="grid grid-cols-3 gap-3 sm:gap-4" aria-live="off">
+              <div class="ig-count-tile rounded-xl py-4 px-2 flex flex-col items-center justify-center gap-1">
+                <span id="ig-days" class="font-heading text-3xl sm:text-[40px] font-bold leading-none text-[#fbde16]">০১</span>
+                <span class="text-xs sm:text-sm font-medium text-[#def7ec]" data-i18n="timer_days">দিন</span>
+              </div>
+              <div class="ig-count-tile rounded-xl py-4 px-2 flex flex-col items-center justify-center gap-1">
+                <span id="ig-hours" class="font-heading text-3xl sm:text-[40px] font-bold leading-none text-[#fbde16]">০৫</span>
+                <span class="text-xs sm:text-sm font-medium text-[#def7ec]" data-i18n="timer_hours">ঘণ্টা</span>
+              </div>
+              <div class="ig-count-tile rounded-xl py-4 px-2 flex flex-col items-center justify-center gap-1">
+                <span id="ig-mins" class="font-heading text-3xl sm:text-[40px] font-bold leading-none text-[#fbde16]">০১</span>
+                <span class="text-xs sm:text-sm font-medium text-[#def7ec]" data-i18n="timer_mins">মিনিট</span>
+              </div>
+            </div>
+
+            <!-- White Location Pill -->
+            <div class="bg-white rounded-xl px-4 py-3 flex items-center justify-center gap-2 text-center shadow-sm">
+              <svg class="size-5 shrink-0 text-[#c10007]" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1112 6a2.5 2.5 0 010 5.5z"></path>
+              </svg>
+              <p class="text-[13.5px] sm:text-sm font-semibold text-[#073c3b]">
+                <span data-i18n="timer_area_prefix">প্রকল্প এলাকা:</span>
+                <a href="coverage-area.html" class="underline decoration-[#046c4e] underline-offset-2 text-[#046c4e] hover:text-[#024d37] transition-colors" data-i18n="timer_area_link">
+                  EARN প্রকল্পভুক্ত ২৫০টি নির্ধারিত উপজেলা
+                </a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Wave Curve -->
+      <img
+        src="https://ig.earndyd.gov.bd/dist/images/ig-landing/hero-curve.svg"
+        alt=""
+        aria-hidden="true"
+        class="pointer-events-none select-none absolute bottom-0 left-0 w-full h-10 sm:h-16 desktop:h-20 object-cover object-top"
+      >
+    </section>
+
+    <!-- SECTION 2: MAIN 2-COLUMN CONTENT GRID -->
+    <section class="mx-auto w-full max-w-[1188px] px-4 grid items-start gap-8 sm:gap-10 py-10 sm:py-12 desktop:grid-cols-[minmax(0,662px)_448px] desktop:justify-between desktop:gap-6 desktop:pt-20 desktop:pb-20">
+
+      <!-- Left Column: Institutional Eligibility & Beneficiary Criteria -->
+      <div id="eligibility" tabindex="-1" class="flex scroll-mt-24 flex-col gap-8 sm:gap-9 outline-none">
+
+        <!-- Card 1: Who Can Apply -->
+        <article class="ig-shadow-soft ig-lift flex flex-col gap-4 rounded-[21px] border border-[#cde6dc] bg-white p-5 sm:px-[26px] sm:py-[27px]">
+          <h2 class="ig-pill-dark text-[17px] sm:text-[18.5px] text-[#b7ff4b] font-heading self-start rounded-[10px] px-4 py-2 leading-[26px] font-bold" data-i18n="elig_card1_title">
+            যারা আবেদন করতে পারবেন (প্রতিষ্ঠানের যোগ্যতা)
+          </h2>
+
+          <ul class="flex max-w-[580px] flex-col gap-3.5">
+            <li class="flex items-start gap-3">
+              <span class="mt-0.5 flex size-[22px] shrink-0 items-center justify-center rounded-full bg-[#cef9e6] text-[15px] font-bold leading-[22px] text-[#00866a]" aria-hidden="true">✓</span>
+              <p class="text-[15px] sm:text-base leading-[25px] text-[#073c3b]" data-i18n-html="elig_b1">
+                <strong class="font-bold">যোগ্য সংস্থা বা প্রতিষ্ঠান:</strong> সরকারি, বেসরকারি, আধা-সরকারি ও স্বায়ত্তশাসিত সংস্থা বা প্রতিষ্ঠান এবং নিবন্ধিত বেসরকারি উন্নয়ন সংস্থা (এনজিও) — এককভাবে বা যৌথ উদ্যোগে।
+              </p>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="mt-0.5 flex size-[22px] shrink-0 items-center justify-center rounded-full bg-[#cef9e6] text-[15px] font-bold leading-[22px] text-[#00866a]" aria-hidden="true">✓</span>
+              <p class="text-[15px] sm:text-base leading-[25px] text-[#073c3b]" data-i18n-html="elig_b2">
+                <strong class="font-bold">বৈধ নিবন্ধন ও দলিলাদি:</strong> এনজিও-এর ক্ষেত্রে আবশ্যিকভাবে <strong class="font-bold">এনজিও বিষয়ক ব্যুরো</strong> অথবা <strong class="font-bold">সমাজকল্যাণ মন্ত্রণালয়ের</strong> নিবন্ধন এবং অন্যান্য সংস্থার ক্ষেত্রে বৈধ সরকারি নিবন্ধন ও লাইসেন্স থাকতে হবে।
+              </p>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="mt-0.5 flex size-[22px] shrink-0 items-center justify-center rounded-full bg-[#cef9e6] text-[15px] font-bold leading-[22px] text-[#00866a]" aria-hidden="true">✓</span>
+              <p class="text-[15px] sm:text-base leading-[25px] text-[#073c3b]" data-i18n-html="elig_b3">
+                <strong class="font-bold">যৌথ উদ্যোগের শর্ত:</strong> প্রধান আবেদনকারী প্রতিষ্ঠান সামগ্রিক দায়িত্ব বহন করবে এবং অংশীদার প্রতিষ্ঠানের ভূমিকা ও জবাবদিহিতা সুস্পষ্টভাবে উল্লেখ থাকবে।
+              </p>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="mt-0.5 flex size-[22px] shrink-0 items-center justify-center rounded-full bg-[#cef9e6] text-[15px] font-bold leading-[22px] text-[#00866a]" aria-hidden="true">✓</span>
+              <p class="text-[15px] sm:text-base leading-[25px] text-[#073c3b]" data-i18n-html="elig_b4">
+                <strong class="font-bold">সক্ষমতা ও অবকাঠামো:</strong> প্রাসঙ্গিক অভিজ্ঞতা, সহায়ক অবকাঠামো এবং পর্যাপ্ত প্রাতিষ্ঠানিক ও আর্থিক সক্ষমতা থাকতে হবে।
+              </p>
+            </li>
+          </ul>
+
+          <!-- Red Ineligibility Callout -->
+          <div class="max-w-[580px] rounded-[10px] border-l-4 border-[#c10007] bg-[#fef2f2] px-4 sm:px-5 py-3 text-[14.5px] sm:text-[15px] leading-[22px] text-[#82181a]">
+            <p data-i18n-html="elig_inelig">
+              <strong class="font-bold">× অযোগ্যতা:</strong> কোনো <strong class="font-bold">ব্যক্তি (Individual)</strong> আবেদন করতে পারবেন না এবং সরকারি বা দাতা সংস্থার অর্থায়নে চলমান কোনো প্রকল্প বা উদ্যোগ এ অনুদানের জন্য আবেদন করতে পারবে না।
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 2: Beneficiary Criteria & Milestone Disbursement -->
+        <article class="ig-shadow-soft ig-lift flex flex-col gap-4 rounded-[21px] border border-[#cde6dc] bg-white p-5 sm:px-[26px] sm:py-[27px]">
+          <h2 class="ig-pill-teal text-[17px] sm:text-[19px] text-white font-heading self-start rounded-[10px] px-4 py-2 leading-[26px] font-bold" data-i18n="elig_card2_title">
+            উপকারভোগীর শর্তাবলি ও কিস্তিভিত্তিক অর্থছাড়
+          </h2>
+
+          <ul class="flex max-w-[580px] flex-col gap-3.5">
+            <li class="flex items-start gap-3">
+              <span class="mt-0.5 flex size-[22px] shrink-0 items-center justify-center rounded-full bg-[#cef9e6] text-[15px] font-bold leading-[22px] text-[#00866a]" aria-hidden="true">✓</span>
+              <p class="text-[15px] sm:text-base leading-[25px] text-[#073c3b]" data-i18n-html="ben_b1">
+                <strong class="font-bold">উপকারভোগীর যোগ্যতা:</strong> বয়স ১৮–৩৫ বছর, জাতীয় পরিচয়পত্র (NID)-ধারী যাচাইকৃত NEET বাংলাদেশি নাগরিক। ন্যূনতম শিক্ষাগত যোগ্যতা <strong class="font-bold">অষ্টম শ্রেণি পাস</strong> (দুর্গম এলাকা বা সুবিধাবঞ্চিত জনগোষ্ঠীর ক্ষেত্রে <strong class="font-bold">পঞ্চম শ্রেণি পাস</strong> গ্রহণযোগ্য)।
+              </p>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="mt-0.5 flex size-[22px] shrink-0 items-center justify-center rounded-full bg-[#cef9e6] text-[15px] font-bold leading-[22px] text-[#00866a]" aria-hidden="true">✓</span>
+              <p class="text-[15px] sm:text-base leading-[25px] text-[#073c3b]" data-i18n-html="ben_b2">
+                <strong class="font-bold">প্রকল্প এলাকা ও অগ্রাধিকার:</strong> দেশের যেকোনো এলাকা হতে প্রস্তাব দাখিল করা যাবে, তবে উপকারভোগীদের EARN প্রকল্পভুক্ত <strong class="font-bold">২৫০টি উপজেলার</strong> বাসিন্দা হতে হবে। যুব নারী উদ্যোক্তা, প্রতিবন্ধী, হিজড়া, ক্ষুদ্র নৃগোষ্ঠী ও জলবায়ু ঝুঁকিপূর্ণ এলাকার যুবদের অগ্রাধিকার দেওয়া হবে।
+              </p>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="mt-0.5 flex size-[22px] shrink-0 items-center justify-center rounded-full bg-[#cef9e6] text-[15px] font-bold leading-[22px] text-[#00866a]" aria-hidden="true">✓</span>
+              <p class="text-[15px] sm:text-base leading-[25px] text-[#073c3b]" data-i18n-html="ben_b3">
+                <strong class="font-bold">অর্থছাড়ের কিস্তি:</strong> চুক্তি ও সূচনা প্রতিবেদনে, ত্রৈমাসিক মাইলফলক অর্জনে এবং কার্যসম্পাদন সমাপ্তিতে কিস্তিভিত্তিক অর্থছাড়। (উপবৃত্তি বা প্রশিক্ষণ ভাতা প্রদান সম্পূর্ণ নিষিদ্ধ)।
+              </p>
+            </li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- Right Column: Submit Proposal, Draft/Tracking, Resource Hub -->
+      <div class="flex w-full flex-col gap-[18px]">
+
+        <!-- Card 1: Dark Register CTA Card -->
+        <div class="ig-register-card ig-shadow-card ig-lift rounded-2xl p-6 sm:p-8">
+          <img
+            src="https://ig.earndyd.gov.bd/dist/images/ig-landing/register-watermark.svg"
+            alt=""
+            aria-hidden="true"
+            width="96"
+            height="96"
+            class="pointer-events-none absolute -right-4 -bottom-4 opacity-90"
+          >
+          <div class="relative flex flex-col items-start gap-[15px]">
+            <span class="rounded-full bg-[#bef264] px-5 py-1 text-xs leading-[1.6] font-medium text-[#144029] shadow-[0_1px_4px_rgba(0,0,0,0.08)]" data-i18n="reg_badge">
+              নতুন প্রস্তাব দাখিল
+            </span>
+            <h3 class="text-lg leading-normal font-semibold text-white" data-i18n="reg_title">প্রস্তাবনা জমা দিন</h3>
+            <p class="pb-2 text-sm leading-relaxed text-[#def7ec]" data-i18n="reg_desc">
+              অনলাইন পোর্টালের ৭টি ধাপ পূরণ করে নির্ধারিত ছকে পূর্ণাঙ্গ প্রস্তাব, নিবন্ধন সনদ, অডিট রিপোর্ট, ESMF পরিকল্পনা, গ্যান্ট চার্ট ও বাজেট দাখিল করুন।
+            </p>
+            <a
+              href="proposal-registration.html"
+              class="font-heading inline-flex items-center gap-2 rounded-lg bg-ig-yellow-500 px-5 py-3 text-base leading-none font-normal text-black transition-colors duration-300 hover:bg-[#cc7b02]"
+            >
+              <span data-i18n="reg_btn">প্রস্তাবনা জমা দিন</span>
+              <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/arrow-right.svg" alt="" width="16" height="16">
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2: Saved Draft & Tracking -->
+        <div class="ig-shadow-soft ig-lift rounded-2xl border border-[#cde6dc] bg-white p-6 sm:p-[30px]">
+          <div class="flex flex-col items-start gap-4">
+            <div class="flex w-full flex-col items-start gap-[11px]">
+              <div class="flex w-full flex-wrap items-center justify-between gap-2">
+                <span class="rounded-full bg-[#cbfae5] px-5 py-1 text-xs leading-[1.6] font-bold text-[#144029]" data-i18n="draft_badge">
+                  খসড়া ও ট্র্যাকিং
+                </span>
+                <a
+                  href="proposal-tracking.html"
+                  class="font-heading ml-auto rounded-lg border border-ig-yellow-500 px-4 py-2 text-xs leading-none font-normal text-ig-yellow-900 hover:bg-ig-yellow-500 hover:text-black transition-colors"
+                  data-i18n="draft_btn"
+                >
+                  খসড়া / ট্র্যাকিং খুলুন →
+                </a>
+              </div>
+              <h3 class="text-lg leading-normal font-semibold text-ig-yellow-700" data-i18n="draft_title">
+                সংরক্ষিত প্রস্তাব চালিয়ে যান
+              </h3>
+            </div>
+            <p class="text-sm leading-relaxed text-[#434343]" data-i18n="draft_desc">
+              ইতোমধ্যে আবেদন শুরু করেছেন? আপনার ট্র্যাকিং আইডি এবং মোবাইল নম্বর বা ই-মেইল ব্যবহার করে সংরক্ষিত খসড়া (Draft) প্রস্তাবে ফিরে যান বা আবেদনের অবস্থা ট্র্যাক করুন।
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 3: Download Resource Hub -->
+        <div id="resources" tabindex="-1" class="ig-dl-card ig-shadow-soft ig-lift scroll-mt-24 rounded-2xl border border-[rgba(106,78,8,0.15)] p-5 sm:p-[30px] outline-none">
+          <div class="flex flex-col items-start gap-[15px]">
+            <span class="rounded-full border border-ig-yellow-300 bg-ig-yellow-50 px-3 py-1 text-xs leading-[1.6] font-medium text-ig-yellow-900" data-i18n="dl_badge">
+              প্রয়োজনীয় ডকুমেন্ট ও টেমপ্লেট
+            </span>
+            <h3 class="text-lg leading-normal font-semibold text-black" data-i18n="dl_title">ডাউনলোড রিসোর্স হাব:</h3>
+
+            <ul class="flex w-full flex-col gap-2">
+              <li>
+                <a href="https://ig.earndyd.gov.bd/media/bzhmedtg/ig-niti-2026.pdf" target="_blank" rel="noopener noreferrer" download="নীতিমালা ২০২৬.pdf" class="ig-dl-row flex items-center gap-2 rounded-2xl border border-[rgba(255,179,0,0.46)] bg-white py-3 pr-4 pl-5 hover:bg-[rgba(255,179,0,0.48)]">
+                  <span class="flex min-w-0 flex-1 items-center gap-3">
+                    <span class="flex w-6 shrink-0 justify-center" aria-hidden="true">
+                      <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/pdf.svg" alt="" width="21" height="24">
+                    </span>
+                    <span class="font-heading min-w-0 text-[15px] sm:text-base leading-snug font-normal text-black">নীতিমালা ২০২৬</span>
+                  </span>
+                  <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/file-download.svg" alt="" width="16" height="16" class="shrink-0">
+                </a>
+              </li>
+
+              <li>
+                <a href="https://ig.earndyd.gov.bd/media/ymab5ylc/ig-%E0%A6%AA-%E0%A6%B0%E0%A6%B8-%E0%A6%A4-%E0%A6%AC-%E0%A6%93-%E0%A6%AC-%E0%A6%9C-%E0%A6%9F-%E0%A6%9B%E0%A6%95.pdf" target="_blank" rel="noopener noreferrer" download="বিজ্ঞপ্তি ইনোভেশন গ্র্যান্টের প্রস্তাব আহ্বান.pdf" class="ig-dl-row flex items-center gap-2 rounded-2xl border border-[rgba(255,179,0,0.46)] bg-white py-3 pr-4 pl-5 hover:bg-[rgba(255,179,0,0.48)]">
+                  <span class="flex min-w-0 flex-1 items-center gap-3">
+                    <span class="flex w-6 shrink-0 justify-center" aria-hidden="true">
+                      <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/pdf.svg" alt="" width="21" height="24">
+                    </span>
+                    <span class="font-heading min-w-0 text-[15px] sm:text-base leading-snug font-normal text-black">বিজ্ঞপ্তি: ইনোভেশন গ্র্যান্টের প্রস্তাব আহ্বান</span>
+                  </span>
+                  <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/file-download.svg" alt="" width="16" height="16" class="shrink-0">
+                </a>
+              </li>
+
+              <li>
+                <a href="https://ig.earndyd.gov.bd/media/luzbwlmk/%E0%A7%A8%E0%A7%AB%E0%A7%A6-%E0%A6%89%E0%A6%AA%E0%A6%9C-%E0%A6%B2-%E0%A6%B0-%E0%A6%A4-%E0%A6%B2-%E0%A6%95.xlsx" target="_blank" rel="noopener noreferrer" download="২৫০ উপজেলার তালিকা.xlsx" class="ig-dl-row flex items-center gap-2 rounded-2xl border border-[rgba(255,179,0,0.46)] bg-white py-3 pr-4 pl-5 hover:bg-[rgba(255,179,0,0.48)]">
+                  <span class="flex min-w-0 flex-1 items-center gap-3">
+                    <span class="flex w-6 shrink-0 justify-center" aria-hidden="true">
+                      <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/excel.svg" alt="" width="24" height="24">
+                    </span>
+                    <span class="font-heading min-w-0 text-[15px] sm:text-base leading-snug font-normal text-black">২৫০ উপজেলার তালিকা</span>
+                  </span>
+                  <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/file-download.svg" alt="" width="16" height="16" class="shrink-0">
+                </a>
+              </li>
+
+              <li>
+                <a href="https://ig.earndyd.gov.bd/media/oomh05rh/ig-proposal-submission-insights_v12.pdf" target="_blank" rel="noopener noreferrer" download="প্রস্তাব জমা সংক্রান্ত তথ্য.pdf" class="ig-dl-row flex items-center gap-2 rounded-2xl border border-[rgba(255,179,0,0.46)] bg-white py-3 pr-4 pl-5 hover:bg-[rgba(255,179,0,0.48)]">
+                  <span class="flex min-w-0 flex-1 items-center gap-3">
+                    <span class="flex w-6 shrink-0 justify-center" aria-hidden="true">
+                      <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/pdf.svg" alt="" width="21" height="24">
+                    </span>
+                    <span class="font-heading min-w-0 text-[15px] sm:text-base leading-snug font-normal text-black">প্রস্তাব জমা সংক্রান্ত তথ্য</span>
+                  </span>
+                  <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/file-download.svg" alt="" width="16" height="16" class="shrink-0">
+                </a>
+              </li>
+
+              <li>
+                <a href="https://ig.earndyd.gov.bd/media/ljidvq5v/ig-proposal-submission-user-manual.pdf" target="_blank" rel="noopener noreferrer" download="প্রস্তাবনা জমাদান নির্দেশিকা.pdf" class="ig-dl-row flex items-center gap-2 rounded-2xl border border-[rgba(255,179,0,0.46)] bg-white py-3 pr-4 pl-5 hover:bg-[rgba(255,179,0,0.48)]">
+                  <span class="flex min-w-0 flex-1 items-center gap-3">
+                    <span class="flex w-6 shrink-0 justify-center" aria-hidden="true">
+                      <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/pdf.svg" alt="" width="21" height="24">
+                    </span>
+                    <span class="font-heading min-w-0 text-[15px] sm:text-base leading-snug font-normal text-black">প্রস্তাবনা জমাদান নির্দেশিকা</span>
+                  </span>
+                  <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/file-download.svg" alt="" width="16" height="16" class="shrink-0">
+                </a>
+              </li>
+
+              <li>
+                <a href="https://ig.earndyd.gov.bd/media/lzfmzhhy/ig-proposal-worked-example-guide.pdf" target="_blank" rel="noopener noreferrer" download="পূর্ণাঙ্গ উদাহরণ নির্দেশিকা.pdf" class="ig-dl-row flex items-center gap-2 rounded-2xl border border-[rgba(255,179,0,0.46)] bg-white py-3 pr-4 pl-5 hover:bg-[rgba(255,179,0,0.48)]">
+                  <span class="flex min-w-0 flex-1 items-center gap-3">
+                    <span class="flex w-6 shrink-0 justify-center" aria-hidden="true">
+                      <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/pdf.svg" alt="" width="21" height="24">
+                    </span>
+                    <span class="font-heading min-w-0 text-[15px] sm:text-base leading-snug font-normal text-black">পূর্ণাঙ্গ উদাহরণ নির্দেশিকা</span>
+                  </span>
+                  <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/file-download.svg" alt="" width="16" height="16" class="shrink-0">
+                </a>
+              </li>
+
+              <li>
+                <a href="https://ig.earndyd.gov.bd/media/pyfnt42x/earn_ig_2026_proposal_template_bn_v20.pdf" target="_blank" rel="noopener noreferrer" download="প্রস্তাবনা টেমপ্লেট - বাংলা.pdf" class="ig-dl-row flex items-center gap-2 rounded-2xl border border-[rgba(255,179,0,0.46)] bg-white py-3 pr-4 pl-5 hover:bg-[rgba(255,179,0,0.48)]">
+                  <span class="flex min-w-0 flex-1 items-center gap-3">
+                    <span class="flex w-6 shrink-0 justify-center" aria-hidden="true">
+                      <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/pdf.svg" alt="" width="21" height="24">
+                    </span>
+                    <span class="font-heading min-w-0 text-[15px] sm:text-base leading-snug font-normal text-black">প্রস্তাবনা টেমপ্লেট - বাংলা</span>
+                  </span>
+                  <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/file-download.svg" alt="" width="16" height="16" class="shrink-0">
+                </a>
+              </li>
+
+              <li>
+                <a href="https://ig.earndyd.gov.bd/media/tufb2oj4/earn_ig_2026_proposal_template_en_v20.pdf" target="_blank" rel="noopener noreferrer" download="প্রস্তাবনা টেমপ্লেট - ইংরেজি.pdf" class="ig-dl-row flex items-center gap-2 rounded-2xl border border-[rgba(255,179,0,0.46)] bg-white py-3 pr-4 pl-5 hover:bg-[rgba(255,179,0,0.48)]">
+                  <span class="flex min-w-0 flex-1 items-center gap-3">
+                    <span class="flex w-6 shrink-0 justify-center" aria-hidden="true">
+                      <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/pdf.svg" alt="" width="21" height="24">
+                    </span>
+                    <span class="font-heading min-w-0 text-[15px] sm:text-base leading-snug font-normal text-black">প্রস্তাবনা টেমপ্লেট - ইংরেজি</span>
+                  </span>
+                  <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/file-download.svg" alt="" width="16" height="16" class="shrink-0">
+                </a>
+              </li>
+
+              <li>
+                <a href="https://ig.earndyd.gov.bd/media/gyuf5pyf/earn_ig_2026_proposal_template_bn_v20.docx" target="_blank" rel="noopener noreferrer" download="প্রস্তাবনা টেমপ্লেট - বাংলা.docx" class="ig-dl-row flex items-center gap-2 rounded-2xl border border-[rgba(255,179,0,0.46)] bg-white py-3 pr-4 pl-5 hover:bg-[rgba(255,179,0,0.48)]">
+                  <span class="flex min-w-0 flex-1 items-center gap-3">
+                    <span class="flex w-6 shrink-0 justify-center" aria-hidden="true">
+                      <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/doc.svg" alt="" width="18" height="24">
+                    </span>
+                    <span class="font-heading min-w-0 text-[15px] sm:text-base leading-snug font-normal text-black">প্রস্তাবনা টেমপ্লেট - বাংলা</span>
+                  </span>
+                  <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/file-download.svg" alt="" width="16" height="16" class="shrink-0">
+                </a>
+              </li>
+
+              <li>
+                <a href="https://ig.earndyd.gov.bd/media/hglho5ic/earn_ig_2026_proposal_template_en_v20.docx" target="_blank" rel="noopener noreferrer" download="প্রস্তাবনা টেমপ্লেট - ইংরেজি.docx" class="ig-dl-row flex items-center gap-2 rounded-2xl border border-[rgba(255,179,0,0.46)] bg-white py-3 pr-4 pl-5 hover:bg-[rgba(255,179,0,0.48)]">
+                  <span class="flex min-w-0 flex-1 items-center gap-3">
+                    <span class="flex w-6 shrink-0 justify-center" aria-hidden="true">
+                      <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/doc.svg" alt="" width="18" height="24">
+                    </span>
+                    <span class="font-heading min-w-0 text-[15px] sm:text-base leading-snug font-normal text-black">প্রস্তাবনা টেমপ্লেট - ইংরেজি</span>
+                  </span>
+                  <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/file-download.svg" alt="" width="16" height="16" class="shrink-0">
+                </a>
+              </li>
+
+              <li>
+                <a href="https://ig.earndyd.gov.bd/media/auqcoped/earn_ig_2026_budget_and_gantt_format_en_v20.xlsx" target="_blank" rel="noopener noreferrer" download="বাজেট ও গ্যান্ট চার্ট ফরম্যাট (ঐচ্ছিক).xlsx" class="ig-dl-row flex items-center gap-2 rounded-2xl border border-[rgba(255,179,0,0.46)] bg-white py-3 pr-4 pl-5 hover:bg-[rgba(255,179,0,0.48)]">
+                  <span class="flex min-w-0 flex-1 items-center gap-3">
+                    <span class="flex w-6 shrink-0 justify-center" aria-hidden="true">
+                      <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/excel.svg" alt="" width="24" height="24">
+                    </span>
+                    <span class="font-heading min-w-0 text-[15px] sm:text-base leading-snug font-normal text-black">বাজেট ও গ্যান্ট চার্ট ফরম্যাট (ঐচ্ছিক)</span>
+                  </span>
+                  <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/file-download.svg" alt="" width="16" height="16" class="shrink-0">
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: 7 PRIORITY SECTORS -->
+    <section id="sectors" tabindex="-1" class="ig-sectors scroll-mt-16 py-14 desktop:pt-20 desktop:pb-[88px] outline-none">
+      <div class="mx-auto w-full max-w-[1188px] px-4 flex flex-col items-center gap-8">
+        <!-- Heading with Horizontal Hairlines -->
+        <div class="flex w-full flex-col items-center gap-4 pb-2 text-center">
+          <div class="flex w-full items-center justify-center gap-6">
+            <span class="hidden h-px min-w-6 flex-1 bg-[#d6d6d6]/70 sm:block" aria-hidden="true"></span>
+            <h2 class="font-heading text-[22px] leading-tight font-bold text-[#fbde16] sm:text-[28px] sm:leading-none" data-i18n="sectors_title">
+              অগ্রাধিকারপ্রাপ্ত ৭টি খাতসমূহ (প্রতি খাতে ন্যূনতম ১টি প্রস্তাব নির্বাচন)
+            </h2>
+            <span class="hidden h-px min-w-6 flex-1 bg-[#d6d6d6]/70 sm:block" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <!-- 7 Centered Flex-Wrap Cards (4 + 3 on Desktop, 2-col on Tablet, 1-col on Mobile) -->
+        <div class="flex w-full flex-wrap justify-center gap-6">
+          <!-- Sector 1 -->
+          <article class="ig-sector-card flex w-full max-w-[400px] flex-col overflow-hidden rounded-[28px] sm:max-w-none sm:w-[calc((100%-24px)/2)] desktop:w-[calc((100%-72px)/4)]">
+            <div class="ig-sector-media relative aspect-[271/162] w-full overflow-hidden bg-white">
+              <img src="https://ig.earndyd.gov.bd/media/cghpgmd0/ig-sector-1.webp" alt="কৃষি ও স্মার্ট কৃষি" loading="lazy" class="size-full object-cover">
+              <span class="ig-sector-haze pointer-events-none absolute inset-0" aria-hidden="true"></span>
+            </div>
+            <div class="ig-sector-body flex min-h-[156px] flex-1 flex-col items-center justify-start gap-3.5 px-4 pt-6 pb-5 text-center">
+              <h3 class="font-heading text-[21px] leading-[1.2] font-bold text-[#fbde16]" data-i18n="sec1_t">কৃষি ও স্মার্ট কৃষি</h3>
+              <p class="text-base leading-normal font-medium text-pretty text-white" data-i18n="sec1_d">প্রক্রিয়াজাতকরণ, মোড়কজাতকরণ ও ফুলচাষ</p>
+            </div>
+          </article>
+
+          <!-- Sector 2 -->
+          <article class="ig-sector-card flex w-full max-w-[400px] flex-col overflow-hidden rounded-[28px] sm:max-w-none sm:w-[calc((100%-24px)/2)] desktop:w-[calc((100%-72px)/4)]">
+            <div class="ig-sector-media relative aspect-[271/162] w-full overflow-hidden bg-white">
+              <img src="https://ig.earndyd.gov.bd/media/ga2e0pwv/ig-sector-2.webp" alt="ক্ষুদ্র ও কুটির শিল্প" loading="lazy" class="size-full object-cover">
+              <span class="ig-sector-haze pointer-events-none absolute inset-0" aria-hidden="true"></span>
+            </div>
+            <div class="ig-sector-body flex min-h-[156px] flex-1 flex-col items-center justify-start gap-3.5 px-4 pt-6 pb-5 text-center">
+              <h3 class="font-heading text-[21px] leading-[1.2] font-bold text-[#fbde16]" data-i18n="sec2_t">ক্ষুদ্র ও কুটির শিল্প</h3>
+              <p class="text-base leading-normal font-medium text-pretty text-white" data-i18n="sec2_d">আধুনিক ও সম্প্রসারণযোগ্য ক্ষুদ্র উৎপাদন</p>
+            </div>
+          </article>
+
+          <!-- Sector 3 -->
+          <article class="ig-sector-card flex w-full max-w-[400px] flex-col overflow-hidden rounded-[28px] sm:max-w-none sm:w-[calc((100%-24px)/2)] desktop:w-[calc((100%-72px)/4)]">
+            <div class="ig-sector-media relative aspect-[271/162] w-full overflow-hidden bg-white">
+              <img src="https://ig.earndyd.gov.bd/media/zwopxre5/ig-sector-3.webp" alt="সৃজনশীল শিল্প" loading="lazy" class="size-full object-cover">
+              <span class="ig-sector-haze pointer-events-none absolute inset-0" aria-hidden="true"></span>
+            </div>
+            <div class="ig-sector-body flex min-h-[156px] flex-1 flex-col items-center justify-start gap-3.5 px-4 pt-6 pb-5 text-center">
+              <h3 class="font-heading text-[21px] leading-[1.2] font-bold text-[#fbde16]" data-i18n="sec3_t">সৃজনশীল শিল্প</h3>
+              <p class="text-base leading-normal font-medium text-pretty text-white" data-i18n="sec3_d">উদ্ভাবনী ডিজাইন, মিডিয়া ও ক্রিয়েটিভ ইকোনমি</p>
+            </div>
+          </article>
+
+          <!-- Sector 4 -->
+          <article class="ig-sector-card flex w-full max-w-[400px] flex-col overflow-hidden rounded-[28px] sm:max-w-none sm:w-[calc((100%-24px)/2)] desktop:w-[calc((100%-72px)/4)]">
+            <div class="ig-sector-media relative aspect-[271/162] w-full overflow-hidden bg-white">
+              <img src="https://ig.earndyd.gov.bd/media/twfgbxtj/ig-sector-4.webp" alt="ক্রীড়া খাত" loading="lazy" class="size-full object-cover">
+              <span class="ig-sector-haze pointer-events-none absolute inset-0" aria-hidden="true"></span>
+            </div>
+            <div class="ig-sector-body flex min-h-[156px] flex-1 flex-col items-center justify-start gap-3.5 px-4 pt-6 pb-5 text-center">
+              <h3 class="font-heading text-[21px] leading-[1.2] font-bold text-[#fbde16]" data-i18n="sec4_t">ক্রীড়া খাত</h3>
+              <p class="text-base leading-normal font-medium text-pretty text-white" data-i18n="sec4_d">ক্রীড়াভিত্তিক উদ্যোক্তা ও যুব কর্মসংস্থান</p>
+            </div>
+          </article>
+
+          <!-- Sector 5 -->
+          <article class="ig-sector-card flex w-full max-w-[400px] flex-col overflow-hidden rounded-[28px] sm:max-w-none sm:w-[calc((100%-24px)/2)] desktop:w-[calc((100%-72px)/4)]">
+            <div class="ig-sector-media relative aspect-[271/162] w-full overflow-hidden bg-white">
+              <img src="https://ig.earndyd.gov.bd/media/4kob1ppn/ig-sector-5.webp" alt="তথ্য ও যোগাযোগ প্রযুক্তি (আইসিটি)" loading="lazy" class="size-full object-cover">
+              <span class="ig-sector-haze pointer-events-none absolute inset-0" aria-hidden="true"></span>
+            </div>
+            <div class="ig-sector-body flex min-h-[156px] flex-1 flex-col items-center justify-start gap-3.5 px-4 pt-6 pb-5 text-center">
+              <h3 class="font-heading text-[21px] leading-[1.2] font-bold text-[#fbde16]" data-i18n="sec5_t">তথ্য ও যোগাযোগ প্রযুক্তি (আইসিটি)</h3>
+              <p class="text-base leading-normal font-medium text-pretty text-white" data-i18n="sec5_d">আইসিটিভিত্তিক উদ্ভাবন ও ডিজিটাল কর্মসংস্থান</p>
+            </div>
+          </article>
+
+          <!-- Sector 6 -->
+          <article class="ig-sector-card flex w-full max-w-[400px] flex-col overflow-hidden rounded-[28px] sm:max-w-none sm:w-[calc((100%-24px)/2)] desktop:w-[calc((100%-72px)/4)]">
+            <div class="ig-sector-media relative aspect-[271/162] w-full overflow-hidden bg-white">
+              <img src="https://ig.earndyd.gov.bd/media/5dqlbdzu/ig-sector-6.webp" alt="ডিজিটাল ব্যবসা ও উৎপাদনশীলতা" loading="lazy" class="size-full object-cover">
+              <span class="ig-sector-haze pointer-events-none absolute inset-0" aria-hidden="true"></span>
+            </div>
+            <div class="ig-sector-body flex min-h-[156px] flex-1 flex-col items-center justify-start gap-3.5 px-4 pt-6 pb-5 text-center">
+              <h3 class="font-heading text-[21px] leading-[1.2] font-bold text-[#fbde16]" data-i18n="sec6_t">ডিজিটাল ব্যবসা ও উৎপাদনশীলতা</h3>
+              <p class="text-base leading-normal font-medium text-pretty text-white" data-i18n="sec6_d">ই-কমার্স ও উৎপাদনশীলতা বৃদ্ধিমূলক উদ্যোগ</p>
+            </div>
+          </article>
+
+          <!-- Sector 7 -->
+          <article class="ig-sector-card flex w-full max-w-[400px] flex-col overflow-hidden rounded-[28px] sm:max-w-none sm:w-[calc((100%-24px)/2)] desktop:w-[calc((100%-72px)/4)]">
+            <div class="ig-sector-media relative aspect-[271/162] w-full overflow-hidden bg-white">
+              <img src="https://ig.earndyd.gov.bd/media/n5cftnd4/ig-sector-7.webp" alt="রপ্তানিমুখী ও আমদানি-বিকল্প শিল্প" loading="lazy" class="size-full object-cover">
+              <span class="ig-sector-haze pointer-events-none absolute inset-0" aria-hidden="true"></span>
+            </div>
+            <div class="ig-sector-body flex min-h-[156px] flex-1 flex-col items-center justify-start gap-3.5 px-4 pt-6 pb-5 text-center">
+              <h3 class="font-heading text-[21px] leading-[1.2] font-bold text-[#fbde16]" data-i18n="sec7_t">রপ্তানিমুখী ও আমদানি-বিকল্প শিল্প</h3>
+              <p class="text-base leading-normal font-medium text-pretty text-white" data-i18n="sec7_d">বৈদেশিক মুদ্রা অর্জন বা সাশ্রয়ী উদ্যোগ</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Bottom Discouraged Sectors Line -->
+        <p class="flex flex-wrap items-center justify-center gap-2.5 text-center text-base sm:text-xl leading-snug pt-2">
+          <img src="https://ig.earndyd.gov.bd/dist/images/ig-landing/discouraged.svg" alt="" width="24" height="24" class="shrink-0">
+          <span class="font-heading font-bold text-[#fbde16]" data-i18n="discouraged_label">নিরুৎসাহিত খাত :</span>
+          <span class="text-white font-medium" data-i18n="discouraged_val">সেলাই, সৌন্দর্যসেবা, মোবাইল মেরামত, হাঁস-মুরগি ও বসতবাড়ি বাগান।</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 4: 5 EVALUATION PILLARS -->
+    <section id="pillars" tabindex="-1" class="bg-[#f3faf6] scroll-mt-20 py-14 desktop:pt-20 desktop:pb-16 outline-none">
+      <div class="mx-auto w-full max-w-[1188px] px-4 flex flex-col items-center gap-8">
+        <div class="flex w-full flex-col items-center gap-2 text-center">
+          <div class="flex w-full items-center justify-center gap-6">
+            <span class="hidden h-px min-w-6 flex-1 bg-[#d6d6d6] sm:block" aria-hidden="true"></span>
+            <h2 class="font-heading text-[24px] sm:text-[30px] leading-tight font-bold text-[#1a1a1a]" data-i18n="pillars_title">
+              ৫টি মূল্যায়ন স্তম্ভ
+            </h2>
+            <span class="hidden h-px min-w-6 flex-1 bg-[#d6d6d6] sm:block" aria-hidden="true"></span>
+          </div>
+          <p class="text-sm sm:text-base font-medium text-[#5a6b65]" data-i18n="pillars_sub">মূল্যায়ন মানদণ্ড</p>
+        </div>
+
+        <div class="grid w-full grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 desktop:grid-cols-5 gap-5">
+          <article class="ig-pillar ig-shadow-soft rounded-2xl p-6 flex flex-col gap-3">
+            <h3 class="ig-pillar-title font-heading text-lg font-bold leading-snug" data-i18n="pil1_t">১. প্রাসঙ্গিকতা ও উদ্ভাবন</h3>
+            <p class="ig-pillar-desc text-sm leading-relaxed" data-i18n="pil1_d">
+              নতুনত্ব, সম্প্রসারণযোগ্যতা, কর্মসংস্থান সৃষ্টি, বৈদেশিক মুদ্রা অর্জন/সাশ্রয় ও জলবায়ু সহনশীলতা।
+            </p>
+          </article>
+
+          <article class="ig-pillar ig-shadow-soft rounded-2xl p-6 flex flex-col gap-3">
+            <h3 class="ig-pillar-title font-heading text-lg font-bold leading-snug" data-i18n="pil2_t">২. প্রাতিষ্ঠানিক সক্ষমতা</h3>
+            <p class="ig-pillar-desc text-sm leading-relaxed" data-i18n="pil2_d">
+              প্রাসঙ্গিক অভিজ্ঞতা, প্রাথমিক বাস্তবায়নের সহায়ক অবকাঠামো ও যৌথ উদ্যোগের ব্যবস্থাপনা।
+            </p>
+          </article>
+
+          <article class="ig-pillar ig-shadow-soft rounded-2xl p-6 flex flex-col gap-3">
+            <h3 class="ig-pillar-title font-heading text-lg font-bold leading-snug" data-i18n="pil3_t">৩. অর্থনৈতিক যৌক্তিকতা (CBA)</h3>
+            <p class="ig-pillar-desc text-sm leading-relaxed" data-i18n="pil3_d">
+              উপকারভোগী প্রতি ব্যয়, ওভারহেড, নিরীক্ষিত বিবরণী ও স্টাইপেন্ড।
+            </p>
+          </article>
+
+          <article class="ig-pillar ig-shadow-soft rounded-2xl p-6 flex flex-col gap-3">
+            <h3 class="ig-pillar-title font-heading text-lg font-bold leading-snug" data-i18n="pil4_t">৪. জেন্ডার ও অন্তর্ভুক্তি</h3>
+            <p class="ig-pillar-desc text-sm leading-relaxed" data-i18n="pil4_d">
+              ন্যূনতম ৬০% নারী উপকারভোগী, প্রতিবন্ধী, হিজড়া, ক্ষুদ্র নৃগোষ্ঠী ও ESMF ঝুঁকি প্রশমন।
+            </p>
+          </article>
+
+          <article class="ig-pillar ig-shadow-soft rounded-2xl p-6 flex flex-col gap-3 sm:col-span-2 lg:col-span-1">
+            <h3 class="ig-pillar-title font-heading text-lg font-bold leading-snug" data-i18n="pil5_t">৫. ফলাফল ও মাইলফলক</h3>
+            <p class="ig-pillar-desc text-sm leading-relaxed" data-i18n="pil5_d">
+              ত্রৈমাসিক নিবন্ধন পরিকল্পনা, কিস্তিভিত্তিক অর্থছাড় সংযোগ ও গ্যান্ট চার্ট (নভেম্বর ২০২৮)
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: BOTTOM CTA BANNER -->
+    <section class="bg-[#f3faf6] pb-16 desktop:pb-24">
+      <div class="mx-auto w-full max-w-[1188px] px-4">
+        <div class="ig-cta ig-shadow-card rounded-2xl min-h-[250px] sm:min-h-[272px] px-6 py-10 sm:p-12 flex flex-col items-center justify-center text-center gap-4">
+          <h2 class="font-heading text-2xl sm:text-[32px] font-bold leading-tight text-[#fff8e7]" data-i18n="cta_title">
+            আপনি কি ইতিবাচক পরিবর্তনের সূচনা করতে প্রস্তুত?
+          </h2>
+          <p class="text-sm sm:text-base text-white/95 max-w-2xl" data-i18n="cta_sub">
+            আপনার উদ্ভাবনী উদ্যোগে দেশজুড়ে গড়ে তুলুন NEET যুবদের টেকসই কর্মসংস্থান
+          </p>
+          <a
+            href="proposal-registration.html"
+            class="mt-2 font-heading inline-flex items-center justify-center rounded-lg bg-ig-yellow-500 hover:bg-[#cc7b02] px-6 py-3.5 text-base font-semibold text-black transition-colors shadow-md"
+            data-i18n="cta_btn"
+          >
+            আপনার প্রস্তাব জমা দিন
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       Official EARN Footer
+       ====================================================================== -->
+  <footer class="earn-footer border-t border-gray-200 relative overflow-hidden">
+    <!-- Decorative Gear Watermark -->
+    <img
+      src="https://ig.earndyd.gov.bd/dist/images/footer-gear.webp"
+      alt=""
+      aria-hidden="true"
+      class="pointer-events-none select-none hidden md:block absolute -right-10 -bottom-8 w-80 opacity-20"
+    >
+
+    <div class="relative z-10 mx-auto w-full max-w-[1188px] px-4 py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+      <!-- Col 1: Brand & Partners -->
+      <div class="flex flex-col items-center md:items-start text-center md:text-left gap-3">
+        <img src="https://ig.earndyd.gov.bd/dist/images/svg/logo.svg" alt="EARN Logo" class="h-20 w-auto">
+        <div>
+          <p class="font-bold text-sm text-[#007f9a]">Economic Acceleration and Resilience for NEET</p>
+          <p class="text-xs text-[#767676] mt-0.5">ইকোনমিক অ্যাকসিলারেশন অ্যান্ড রেজিলিয়েন্স ফর নিট</p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-3 pt-3 w-full max-w-[300px]">
+          <a href="https://moysports.gov.bd/" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center text-center gap-1.5 group">
+            <span class="text-[11px] text-gray-500 leading-tight">উদ্যোগী মন্ত্রণালয়</span>
+            <img src="https://ig.earndyd.gov.bd/dist/images/svg/ministry-of-youth.svg" alt="যুব ও ক্রীড়া মন্ত্রণালয়" class="h-10 w-auto group-hover:scale-105 transition-transform">
+            <span class="text-[10px] text-gray-600 leading-tight">যুব ও ক্রীড়া মন্ত্রণালয়</span>
+          </a>
+          <a href="https://dyd.gov.bd/" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center text-center gap-1.5 group">
+            <span class="text-[11px] text-gray-500 leading-tight">বাস্তবায়নকারী সংস্থা</span>
+            <img src="https://ig.earndyd.gov.bd/dist/images/svg/dyd-logo.svg" alt="যুব উন্নয়ন অধিদপ্তর" class="h-10 w-auto group-hover:scale-105 transition-transform">
+            <span class="text-[10px] text-gray-600 leading-tight">যুব উন্নয়ন অধিদপ্তর</span>
+          </a>
+          <a href="https://www.worldbank.org/" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center text-center gap-1.5 group">
+            <span class="text-[11px] text-gray-500 leading-tight">ঋণ সহায়তায়</span>
+            <img src="https://ig.earndyd.gov.bd/dist/images/svg/world-bank.svg" alt="World Bank" class="h-10 w-auto group-hover:scale-105 transition-transform">
+          </a>
+        </div>
+      </div>
+
+      <!-- Col 2: Address & Social -->
+      <div class="flex flex-col gap-3">
+        <h3 class="font-heading text-base font-bold text-gray-900">ঠিকানা</h3>
+        <address class="not-italic text-sm leading-relaxed text-gray-600">
+          EARN প্রকল্প<br>
+          জাতীয় ক্রীড়া পরিষদ ভবন<br>
+          লেভেল-১৯, ৬২/৩, পুরানা পল্টন<br>
+          ঢাকা-১০০০
+        </address>
+        <div class="pt-2">
+          <p class="text-xs font-semibold text-gray-700 mb-2">সোশ্যাল মিডিয়া</p>
+          <a
+            href="https://www.facebook.com/EARNProjectDYD"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="EARN Project Facebook"
+            class="inline-flex items-center justify-center size-9 rounded-md bg-gray-100 hover:bg-[#1877F2] transition-colors group"
+          >
+            <img src="https://ig.earndyd.gov.bd/dist/images/svg/social-facebook.svg" alt="Facebook" class="size-6 group-hover:brightness-0 group-hover:invert transition">
+          </a>
+        </div>
+      </div>
+
+      <!-- Col 3: Important Links -->
+      <div class="flex flex-col gap-3">
+        <h3 class="font-heading text-base font-bold text-gray-900">জরুরি লিঙ্কসমুহ</h3>
+        <ul class="flex flex-col gap-2 text-sm text-gray-600">
+          <li><a href="https://moysports.gov.bd/" target="_blank" rel="noopener noreferrer" class="hover:text-[#046c4e] hover:underline">যুব ও ক্রীড়া মন্ত্রণালয়</a></li>
+          <li><a href="https://dyd.gov.bd/" target="_blank" rel="noopener noreferrer" class="hover:text-[#046c4e] hover:underline">যুব উন্নয়ন অধিদপ্তর</a></li>
+          <li><a href="https://www.worldbank.org/" target="_blank" rel="noopener noreferrer" class="hover:text-[#046c4e] hover:underline">বিশ্ব ব্যাংক</a></li>
+          <li><a href="https://lged.gov.bd/" target="_blank" rel="noopener noreferrer" class="hover:text-[#046c4e] hover:underline">স্থানীয় সরকার প্রকৌশল অধিদপ্তর</a></li>
+          <li><span class="text-gray-600">EARN এমআইএস সাপোর্ট সেল</span></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: IMS App Download -->
+      <div class="flex flex-col gap-3 items-start">
+        <h3 class="font-heading text-base font-bold text-gray-900">আইএমএস অ্যাপ ডাউনলোড করুন</h3>
+        <a href="https://play.google.com/store/apps/details?id=bd.gov.earndyd.ims.main" target="_blank" rel="noopener noreferrer" class="inline-block hover:opacity-90 transition-opacity">
+          <img src="https://ig.earndyd.gov.bd/dist/images/download-app-button.webp" alt="Get it on Google Play" class="h-12 w-auto">
+        </a>
+        <div class="hidden desktop:block bg-white p-2 rounded-lg border border-gray-200 shadow-xs mt-1">
+          <img src="https://ig.earndyd.gov.bd/media/4ivlrgj5/playstore-apk.png" alt="Play Store QR Code" class="size-28">
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Copyright Bar -->
+    <div class="earn-footer-bottom border-t border-gray-200">
+      <div class="mx-auto w-full max-w-[1188px] px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-gray-600">
+        <p class="text-center sm:text-left">© ২০২৬ EARN প্রকল্প, যুব উন্নয়ন অধিদপ্তর, যুব ও ক্রীড়া মন্ত্রণালয়। সর্বস্বত্ব সংরক্ষিত</p>
+        <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
+          <a href="terms-and-conditions.html" class="hover:text-[#046c4e] hover:underline">শর্তাবলি</a>
+          <a href="security-advice.html" class="hover:text-[#046c4e] hover:underline">নিরাপত্তা পরামর্শ</a>
+          <a href="privacy-notice.html" class="hover:text-[#046c4e] hover:underline">প্রাইভেসি নোটিশ</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       Floating Left Section Scrollspy Navigation (Desktop Dots + Mobile FAB)
+       ====================================================================== -->
+  <nav aria-label="সেকশন নেভিগেশন" class="ig-section-nav hidden xl:flex fixed left-4 top-1/2 -translate-y-1/2 z-40 flex-col items-center gap-3 rounded-full bg-white/90 backdrop-blur-md px-2 py-3.5 shadow-lg border border-gray-200">
+    <a href="#eligibility" title="যোগ্যতা ও শর্তাবলি" aria-label="যোগ্যতা ও শর্তাবলি" class="target-current">
+      <span class="dot"></span>
+    </a>
+    <a href="#resources" title="রিসোর্স ডাউনলোড" aria-label="রিসোর্স ডাউনলোড">
+      <span class="dot"></span>
+    </a>
+    <a href="#sectors" title="৭টি অগ্রাধিকার খাত" aria-label="৭টি অগ্রাধিকার খাত">
+      <span class="dot"></span>
+    </a>
+    <a href="#pillars" title="৫টি মূল্যায়ন স্তম্ভ" aria-label="৫টি মূল্যায়ন স্তম্ভ">
+      <span class="dot"></span>
+    </a>
+  </nav>
+
+  <!-- Mobile Left Quick-Jump FAB -->
+  <div class="xl:hidden fixed left-3 bottom-6 z-40">
+    <button
+      id="mobile-section-fab"
+      type="button"
+      aria-expanded="false"
+      aria-controls="mobile-section-sheet"
+      aria-label="সেকশন তালিকা খুলুন"
+      class="flex size-11 items-center justify-center rounded-full bg-[#046c4e] text-white shadow-lg hover:bg-[#035a40] cursor-pointer"
+    >
+      <svg class="size-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h10"></path>
+      </svg>
+    </button>
+    <div id="mobile-section-sheet" hidden class="absolute bottom-14 left-0 w-56 rounded-xl bg-white shadow-xl border border-gray-200 p-2 flex flex-col gap-1">
+      <a href="#eligibility" class="px-3 py-2.5 rounded-lg text-sm font-semibold text-[#073c3b] hover:bg-[#f3faf6]">যোগ্যতা ও শর্তাবলি</a>
+      <a href="#resources" class="px-3 py-2.5 rounded-lg text-sm font-semibold text-[#073c3b] hover:bg-[#f3faf6]">রিসোর্স ডাউনলোড</a>
+      <a href="#sectors" class="px-3 py-2.5 rounded-lg text-sm font-semibold text-[#073c3b] hover:bg-[#f3faf6]">৭টি অগ্রাধিকার খাত</a>
+      <a href="#pillars" class="px-3 py-2.5 rounded-lg text-sm font-semibold text-[#073c3b] hover:bg-[#f3faf6]">৫টি মূল্যায়ন স্তম্ভ</a>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       Floating Right Accessibility Widget
+       ====================================================================== -->
+  <div id="a11y-widget" class="fixed right-0 top-1/2 -translate-y-1/2 z-50 flex items-center">
+    <button
+      type="button"
+      data-a11y-toggle
+      aria-expanded="false"
+      aria-controls="a11y-panel"
+      aria-label="অ্যাক্সেসিবিলিটি টুলস"
+      class="flex size-11 items-center justify-center rounded-l-xl bg-gradient-to-b from-[#030818] to-[#08321d] text-white shadow-lg border border-r-0 border-white/20 hover:brightness-110 cursor-pointer"
+    >
+      <svg class="size-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 2a2 2 0 110 4 2 2 0 010-4zm9 7h-6v13h-2v-6h-2v6H9V9H3V7h18v2z"></path>
+      </svg>
+    </button>
+
+    <div
+      id="a11y-panel"
+      data-a11y-panel
+      hidden
+      class="w-[272px] bg-white rounded-l-2xl shadow-2xl border border-gray-200 p-4 flex flex-col gap-3.5"
+    >
+      <div class="flex items-center justify-between border-b border-gray-100 pb-2">
+        <h2 class="font-heading text-sm font-bold text-[#073c3b]">অ্যাক্সেসিবিলিটি সেটিংস</h2>
+        <button type="button" data-a11y-close aria-label="বন্ধ করুন" class="size-7 flex items-center justify-center rounded-md hover:bg-gray-100 text-gray-600 cursor-pointer">✕</button>
+      </div>
+
+      <!-- Font Size -->
+      <div class="flex items-center justify-between gap-2 text-xs">
+        <span class="font-semibold text-gray-700">ফন্ট সাইজ (<span data-a11y-font-val>১x</span>)</span>
+        <div class="flex items-center gap-1.5">
+          <button type="button" data-a11y-step="fontStep:-" aria-label="ফন্ট ছোট করুন" class="size-8 rounded-lg border border-gray-200 font-bold hover:bg-gray-100 cursor-pointer">−</button>
+          <button type="button" data-a11y-step="fontStep:+" aria-label="ফন্ট বড় করুন" class="size-8 rounded-lg border border-gray-200 font-bold hover:bg-gray-100 cursor-pointer">+</button>
+        </div>
+      </div>
+
+      <!-- Letter Spacing -->
+      <div class="flex items-center justify-between gap-2 text-xs">
+        <span class="font-semibold text-gray-700">অক্ষর দূরত্ব (<span data-a11y-letter-val>স্বাভাবিক</span>)</span>
+        <div class="flex items-center gap-1.5">
+          <button type="button" data-a11y-step="letterStep:-" aria-label="অক্ষর দূরত্ব কমান" class="size-8 rounded-lg border border-gray-200 font-bold hover:bg-gray-100 cursor-pointer">−</button>
+          <button type="button" data-a11y-step="letterStep:+" aria-label="অক্ষর দূরত্ব বাড়ান" class="size-8 rounded-lg border border-gray-200 font-bold hover:bg-gray-100 cursor-pointer">+</button>
+        </div>
+      </div>
+
+      <!-- Line Height -->
+      <div class="flex items-center justify-between gap-2 text-xs">
+        <span class="font-semibold text-gray-700">লাইন হাইট (<span data-a11y-line-val>স্বাভাবিক</span>)</span>
+        <div class="flex items-center gap-1.5">
+          <button type="button" data-a11y-step="lineStep:-" aria-label="লাইন হাইট কমান" class="size-8 rounded-lg border border-gray-200 font-bold hover:bg-gray-100 cursor-pointer">−</button>
+          <button type="button" data-a11y-step="lineStep:+" aria-label="লাইন হাইট বাড়ান" class="size-8 rounded-lg border border-gray-200 font-bold hover:bg-gray-100 cursor-pointer">+</button>
+        </div>
+      </div>
+
+      <!-- Mode Toggles -->
+      <div class="grid grid-cols-2 gap-2 pt-1">
+        <button type="button" data-a11y-flag="invert" aria-pressed="false" class="px-2.5 py-2 rounded-lg border border-gray-200 bg-gray-50 text-xs font-semibold text-gray-700 cursor-pointer">ইনভার্ট</button>
+        <button type="button" data-a11y-flag="monochrome" aria-pressed="false" class="px-2.5 py-2 rounded-lg border border-gray-200 bg-gray-50 text-xs font-semibold text-gray-700 cursor-pointer">মনোক্রোম</button>
+        <button type="button" data-a11y-flag="highlightLinks" aria-pressed="false" class="px-2.5 py-2 rounded-lg border border-gray-200 bg-gray-50 text-xs font-semibold text-gray-700 cursor-pointer">লিংক হাইলাইট</button>
+        <button type="button" data-a11y-flag="bigCursor" aria-pressed="false" class="px-2.5 py-2 rounded-lg border border-gray-200 bg-gray-50 text-xs font-semibold text-gray-700 cursor-pointer">বড় কার্সর</button>
+      </div>
+
+      <button type="button" data-a11y-reset class="w-full py-2 rounded-lg bg-[#f5c43d] hover:bg-[#e5b32a] text-xs font-bold text-black cursor-pointer">
+        সব রিসেট করুন
+      </button>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       Scroll-to-Top Floating Button
+       ====================================================================== -->
+  <button
+    id="scroll-to-top"
+    type="button"
+    aria-label="উপরে ফিরে যান"
+    class="fixed bottom-6 right-5 z-40 size-11 rounded-full bg-white border-2 border-[#fdb913] text-[#073c3b] hover:bg-[#fdb913] shadow-lg flex items-center justify-center transition-all duration-300 opacity-0 pointer-events-none translate-y-4 cursor-pointer"
+  >
+    <svg class="size-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"></path>
+    </svg>
+  </button>
+
+  <script src="assets/portal.js"></script>
+  <script>
+    // Bilingual BN <-> EN live toggle on the Innovation Grant landing page
+    (function () {
+      const TRANSLATIONS = {
+        en: {
+          pageTitle: "Innovation Grant 2026 — EARN portal",
+          langBtn: "বাংলা",
+          nav_submit: "Proposal Submission",
+          nav_track: "Proposal Tracking",
+          nav_grm: "GRM",
+          grm_sop: "SoP of the GRM At a Glance",
+          grm_submit: "Grievance Submission",
+          grm_track: "Track Complaint",
+          nav_portal: "EARN Portal",
+          nav_login: "Login",
+          nav_location: "Office Location",
+          nav_change_lang: "Change Language",
+          notice_bar: '⚠ Notice: IG proposal submission is fully online and free of charge. Technical assistance: Helpline <a href="tel:09606777788" class="underline">09606777788</a> · WhatsApp 01713239003 (messages only) · Complaints: ACC hotline 106 or the <a href="grievance-submission.html" class="underline hover:text-amber-200">EARN portal</a>. <a href="https://ig.earndyd.gov.bd/media/tpkklt2r/ig-no-payment-notice-2026-11-22.pdf" target="_blank" rel="noopener noreferrer" class="underline hover:text-amber-200">Details →</a>',
+          hero_badge: "Call for Proposals Open (10 November 2026 – 15 December 2026)",
+          hero_h1_line1: "Let’s Fund Youth Employment:",
+          hero_h1_line2: "With Your Innovation for a Brighter Bangladesh",
+          hero_desc: "Open, competitive grants under the EARN Project's Innovation Grant Implementation Policy 2026, implemented by the Department of Youth Development (DYD). Supporting innovative models that connect NEET (Not in Education, Employment, or Training) youth—especially young women—to wage employment and entrepreneurship.",
+          stat1_val: "BDT 2–5 Crore",
+          stat1_label: "Per Proposal Minimum Beneficiaries:<br>1,175 (2 Cr) – 2,950 (5 Cr)",
+          stat2_val: "25,000 NEET Youth",
+          stat2_label: "Combined target:<br>At least 15,000 (60%) young women",
+          timer_title: "Submission Window",
+          timer_deadline: "Deadline: 15 December 2026, 5:00 PM",
+          timer_days: "Days",
+          timer_hours: "Hours",
+          timer_mins: "Minutes",
+          timer_area_prefix: "Project Area:",
+          timer_area_link: "250 designated EARN Project Upazilas",
+          elig_card1_title: "Who Can Apply (Institutional Eligibility)",
+          elig_card2_title: "Beneficiary Criteria & Milestone-Based Disbursement",
+          reg_badge: "New Proposal Submission",
+          reg_title: "Submit Proposal",
+          reg_desc: "Complete the 7 online steps to submit your full proposal, registration certificates, audit report, ESMF plan, Gantt chart, and budget.",
+          reg_btn: "Submit Proposal",
+          draft_badge: "Draft & Tracking",
+          draft_btn: "Open Draft / Tracking →",
+          draft_title: "Continue Saved Proposal",
+          draft_desc: "Already started an application? Use your Tracking ID and registered mobile number or e-mail to resume your saved draft or track application status.",
+          dl_badge: "Required Documents & Templates",
+          dl_title: "Download Resource Hub:",
+          sectors_title: "7 Priority Sectors (At Least 1 Proposal Selected per Sector)",
+          discouraged_label: "Discouraged Sectors :",
+          discouraged_val: "Tailoring, beauty parlour, mobile repair, poultry farming, and homestead gardening.",
+          pillars_title: "5 Evaluation Pillars",
+          pillars_sub: "Evaluation Criteria",
+          cta_title: "Are you ready to spark positive change?",
+          cta_sub: "Build sustainable employment for NEET youth across Bangladesh through your innovative initiative",
+          cta_btn: "Submit Your Proposal",
+        },
+      };
+
+      // Save original Bengali text
+      const originals = {};
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        originals[el.dataset.i18n] = el.textContent;
+      });
+      document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+        originals[el.dataset.i18nHtml] = el.innerHTML;
+      });
+      originals.pageTitle = document.title;
+
+      let currentLang = "bn";
+      const setLang = (lang) => {
+        currentLang = lang;
+        document.documentElement.lang = lang;
+        document.title = lang === "en" ? TRANSLATIONS.en.pageTitle : originals.pageTitle;
+        document.querySelectorAll("[data-lang-label]").forEach((el) => {
+          el.textContent = lang === "en" ? TRANSLATIONS.en.langBtn : "ENGLISH";
+        });
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.dataset.i18n;
+          el.textContent = lang === "en" && TRANSLATIONS.en[key] ? TRANSLATIONS.en[key] : originals[key];
+        });
+        document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+          const key = el.dataset.i18nHtml;
+          el.innerHTML = lang === "en" && TRANSLATIONS.en[key] ? TRANSLATIONS.en[key] : originals[key];
+        });
+        window.dispatchEvent(new CustomEvent("ig:langchange"));
+      };
+
+      document.querySelectorAll("[data-lang-toggle]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setLang(currentLang === "bn" ? "en" : "bn");
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

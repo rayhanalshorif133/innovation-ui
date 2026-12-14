@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>অভিযোগের অবস্থা দেখুন — EARN পোর্টাল</title>
+  <link rel="icon" href="https://ig.earndyd.gov.bd/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          screens: { desktop: "1200px" },
+          colors: {
+            "earn-yellow": { 500: "#fdb913", 900: "#6a4e08" },
+            "ig-yellow": { 50: "#fefae8", 300: "#ffcf33", 500: "#eca306", 700: "#a35605", 900: "#723811" },
+          },
+          fontFamily: {
+            heading: ['"Li Ador Noirrit VR"', '"Hind Siliguri"', '"Noto Sans Bengali"', "sans-serif"],
+            body: ['"Noto Sans Bengali UI"', '"Noto Sans Bengali"', "system-ui", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="font-body text-gray-800 bg-gray-50 min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="bg-white drop-shadow-[0px_1px_1px_rgba(0,0,0,0.08)] sticky top-0 z-50">
+    <div class="px-4 desktop:px-[clamp(16px,6vw,120px)] py-3 flex items-center justify-between gap-4 w-full relative">
+      <div class="flex items-center gap-2.5 sm:gap-3 shrink-0">
+        <a href="https://dyd.gov.bd/" target="_blank" rel="noopener noreferrer">
+          <img src="https://ig.earndyd.gov.bd/dist/images/dyd-logo-full.png" alt="যুব উন্নয়ন অধিদপ্তর" class="h-9 sm:h-10 w-auto">
+        </a>
+        <a href="innovation-grant.html">
+          <img src="https://ig.earndyd.gov.bd/dist/images/svg/logo-header.svg" alt="EARN" class="h-9 sm:h-10 w-auto">
+        </a>
+      </div>
+
+      <nav aria-label="প্রাথমিক নেভিগেশন" class="hidden desktop:flex items-center gap-5">
+        <a href="innovation-grant.html" class="font-bold text-sm text-gray-700 px-2.5 py-1.5 rounded-lg hover:bg-gray-50 hover:text-[#046c4e]">ইনোভেশন গ্রান্ট</a>
+        <a href="grievance-submission.html" class="font-bold text-sm text-gray-700 px-2.5 py-1.5 rounded-lg hover:bg-gray-50 hover:text-[#046c4e]">অভিযোগ দাখিল</a>
+        <a href="grievance-tracking.html" aria-current="page" class="font-bold text-sm text-[#046c4e] bg-[#f3faf6] border-b-2 border-[#046c4e] px-2.5 py-1.5 rounded-t-lg">অভিযোগের অবস্থা জানুন</a>
+      </nav>
+
+      <div class="hidden desktop:flex items-center shrink-0 gap-4">
+        <a href="innovation-grant.html" class="px-4 py-2 rounded-lg bg-[#046c4e] hover:bg-[#035a40] font-bold text-sm text-white">ইনোভেশন গ্রান্ট</a>
+        <a href="https://ims.earndyd.gov.bd" target="_blank" rel="noopener noreferrer" class="border border-[#f5c43d] text-[#5e4708] font-bold text-sm px-5 py-1.5 rounded-lg hover:bg-[#f5c43d] hover:text-black">লগ ইন</a>
+      </div>
+
+      <div class="desktop:hidden flex items-center">
+        <button type="button" data-mobile-menu-toggle aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="মেনু" class="flex items-center justify-center size-10 rounded-full hover:bg-gray-50 cursor-pointer">
+          <img data-icon-open src="https://ig.earndyd.gov.bd/dist/images/svg/hamburger.svg" alt="" class="size-6">
+          <svg data-icon-close class="size-6 hidden" fill="none" stroke="#1f2a37" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+
+      <div id="mobile-nav-drawer" hidden class="desktop:hidden absolute top-full left-0 right-0 bg-white shadow-xl border-t border-gray-100 z-50">
+        <div class="px-5">
+          <a href="innovation-grant.html" class="block py-4 font-bold text-base text-[#434343] border-b border-[#f5f5f5]">ইনোভেশন গ্রান্ট</a>
+          <a href="grievance-submission.html" class="block py-4 font-bold text-base text-[#434343] border-b border-[#f5f5f5]">অভিযোগ দাখিল</a>
+          <a href="grievance-tracking.html" aria-current="page" class="block py-4 font-bold text-base text-[#046c4e]">অভিযোগের অবস্থা জানুন</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Card -->
+  <main class="flex-1 flex items-center justify-center py-14 px-4">
+    <div class="w-full max-w-lg bg-white rounded-2xl shadow-[0px_2px_12px_rgba(0,0,0,0.06)] border border-gray-200/80 p-6 sm:p-8 lg:p-10">
+      <div class="flex items-center gap-3 mb-5">
+        <a href="innovation-grant.html" aria-label="ফিরে যান" class="size-9 rounded-full border border-[#f5c43d] bg-[#fefae8] text-[#723811] hover:bg-[#f5c43d] flex items-center justify-center shrink-0">←</a>
+        <h1 class="font-heading text-xl sm:text-2xl font-bold text-gray-900">অভিযোগের অবস্থা দেখুন</h1>
+      </div>
+
+      <div id="grm-track-status" role="status" aria-live="polite" hidden class="mb-5 rounded-xl border border-emerald-300 bg-emerald-50 p-4 text-emerald-950"></div>
+
+      <form id="grm-track-form" action="#" method="GET" novalidate class="flex flex-col gap-5">
+        <div class="flex flex-col gap-1.5">
+          <label for="caseId" class="text-sm font-semibold text-gray-800">
+            কেস আইডি <span class="text-red-600">*</span>
+          </label>
+          <input
+            type="text"
+            id="caseId"
+            name="caseId"
+            required
+            dir="ltr"
+            placeholder="GRM-2026-XXXXX"
+            autocorrect="off"
+            autocapitalize="characters"
+            spellcheck="false"
+            aria-describedby="caseId-hint caseId-error"
+            data-required-msg="অনুগ্রহ করে আপনার কেস আইডি লিখুন।"
+            class="w-full rounded-lg border border-gray-300 px-3.5 py-2.5 text-sm focus:border-[#fdb913] focus:ring-2 focus:ring-[#fdb913]/30 focus:outline-none"
+          >
+          <p id="caseId-hint" class="text-xs text-gray-500">অভিযোগ জমা দেওয়ার সময় পাওয়া কেস আইডি লিখুন</p>
+          <p id="caseId-error" class="hidden text-xs font-medium text-red-600"></p>
+        </div>
+
+        <button
+          type="submit"
+          class="w-full rounded-lg bg-earn-yellow-500 hover:bg-[#e5a50a] px-6 py-3 text-base font-bold text-black shadow-sm transition-colors cursor-pointer min-h-[48px]"
+        >
+          অবস্থা দেখুন
+        </button>
+
+        <p class="text-center text-sm text-gray-600">
+          নতুন অভিযোগ করতে চান? <a href="grievance-submission.html" class="font-bold text-[#046c4e] hover:underline">অভিযোগ দাখিল করুন</a>
+        </p>
+      </form>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="earn-footer border-t border-gray-200">
+    <div class="earn-footer-bottom">
+      <div class="mx-auto w-full max-w-[1188px] px-4 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-gray-600">
+        <p>© ২০২৬ EARN প্রকল্প, যুব উন্নয়ন অধিদপ্তর, যুব ও ক্রীড়া মন্ত্রণালয়। সর্বস্বত্ব সংরক্ষিত</p>
+        <div class="flex flex-wrap items-center gap-4 sm:gap-6">
+          <a href="terms-and-conditions.html" class="hover:text-[#046c4e] hover:underline">শর্তাবলি</a>
+          <a href="security-advice.html" class="hover:text-[#046c4e] hover:underline">নিরাপত্তা পরামর্শ</a>
+          <a href="privacy-notice.html" class="hover:text-[#046c4e] hover:underline">প্রাইভেসি নোটিশ</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/portal.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const form = document.getElementById("grm-track-form");
+      const statusBox = document.getElementById("grm-track-status");
+      window.bindAccessibleForm(form, (fd) => {
+        const id = String(fd.get("caseId")).trim().toUpperCase();
+        statusBox.innerHTML = `
+          <p class="font-bold text-sm">কেস আইডি: <code class="font-mono bg-white px-2 py-0.5 rounded border border-emerald-300">${id.replace(/</g, "&lt;")}</code></p>
+          <p class="text-sm mt-1">বর্তমান অবস্থা: <span class="inline-flex rounded-full bg-amber-100 text-amber-900 px-2.5 py-0.5 text-xs font-bold">পর্যালোচনাধীন (ডেমো প্রিভিউ)</span></p>
+          <p class="text-xs text-emerald-800 mt-1">সংশ্লিষ্ট অভিযোগ নিষ্পত্তি কর্মকর্তা বিষয়টি যাচাই করছেন।</p>
+        `;
+        statusBox.hidden = false;
+      });
+    });
+  </script>
+</body>
+</html>

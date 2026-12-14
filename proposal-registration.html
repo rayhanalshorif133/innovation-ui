@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>নতুন আবেদন — প্রাথমিক নিবন্ধন — EARN পোর্টাল</title>
+  <link rel="icon" href="https://ig.earndyd.gov.bd/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          screens: { desktop: "1200px" },
+          colors: {
+            "earn-yellow": { 500: "#fdb913", 900: "#6a4e08" },
+            "ig-yellow": { 50: "#fefae8", 300: "#ffcf33", 500: "#eca306", 700: "#a35605", 900: "#723811" },
+          },
+          fontFamily: {
+            heading: ['"Li Ador Noirrit VR"', '"Hind Siliguri"', '"Noto Sans Bengali"', "sans-serif"],
+            body: ['"Noto Sans Bengali UI"', '"Noto Sans Bengali"', "system-ui", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="font-body text-gray-800 bg-gray-50 min-h-screen flex flex-col">
+
+  <!-- Sticky Header -->
+  <header class="bg-white drop-shadow-[0px_1px_1px_rgba(0,0,0,0.08)] sticky top-0 z-50">
+    <div class="px-4 desktop:px-[clamp(16px,6vw,120px)] py-3 flex items-center justify-between gap-4 w-full relative">
+      <div class="flex items-center gap-2.5 sm:gap-3 shrink-0">
+        <a href="https://dyd.gov.bd/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2">
+          <img src="https://ig.earndyd.gov.bd/dist/images/dyd-logo-full.png" alt="যুব উন্নয়ন অধিদপ্তর" class="h-9 sm:h-10 w-auto">
+        </a>
+        <a href="innovation-grant.html" class="flex items-center">
+          <img src="https://ig.earndyd.gov.bd/dist/images/svg/logo-header.svg" alt="EARN" class="h-9 sm:h-10 w-auto">
+        </a>
+      </div>
+
+      <nav aria-label="প্রাথমিক নেভিগেশন" class="hidden desktop:flex items-center gap-6">
+        <a href="proposal-registration.html" aria-current="page" class="font-body font-bold text-sm text-[#046c4e] bg-[#f3faf6] border-b-2 border-[#046c4e] px-2.5 py-1.5 rounded-t-lg transition-colors">
+          প্রস্তাবনা জমা দিন
+        </a>
+        <div class="w-px h-6 bg-gray-200" aria-hidden="true"></div>
+        <a href="proposal-tracking.html" class="font-body font-bold text-sm text-gray-700 px-2.5 py-1.5 rounded-lg hover:bg-gray-50 hover:text-earn-yellow-500 transition-colors">
+          প্রস্তাবনা ট্র্যাকিং
+        </a>
+      </nav>
+
+      <div class="hidden desktop:flex items-center shrink-0 gap-4 xl:gap-5">
+        <button type="button" class="text-[#1f2a37] hover:text-gray-500 p-1 cursor-pointer" aria-label="অনুসন্ধান">
+          <img src="https://ig.earndyd.gov.bd/dist/images/svg/search.svg" alt="" class="size-6">
+        </button>
+        <a href="office-location.html" class="text-[#1f2a37] hover:text-gray-500 p-1" aria-label="অফিস লোকেশন" title="অফিস লোকেশন">
+          <img src="https://ig.earndyd.gov.bd/dist/images/svg/location.svg" alt="" class="size-6">
+        </a>
+        <a href="innovation-grant.html" class="font-body flex items-center gap-2 font-medium text-sm text-[#1f2a37] hover:text-earn-yellow-500 transition-colors">
+          <img src="https://ig.earndyd.gov.bd/dist/images/svg/lang-switch.svg" alt="" class="size-5">
+          মূল পাতা
+        </a>
+        <a href="https://www.earndyd.gov.bd/" target="_blank" rel="noopener noreferrer" class="font-body flex items-center gap-2 px-4 py-2 rounded-lg whitespace-nowrap bg-[#046c4e] hover:bg-[#035a40] font-bold text-sm text-white transition-colors">
+          EARN পোর্টাল
+        </a>
+        <a href="https://ims.earndyd.gov.bd" target="_blank" rel="noopener noreferrer" class="font-body inline-flex items-center justify-center border border-[#f5c43d] text-[#5e4708] font-bold text-sm px-5 py-1.5 rounded-lg whitespace-nowrap hover:bg-[#f5c43d] hover:text-black transition-colors">
+          লগ ইন
+        </a>
+      </div>
+
+      <!-- Mobile Controls -->
+      <div class="desktop:hidden flex items-center gap-1">
+        <button type="button" data-mobile-menu-toggle aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="মেনু" class="flex items-center justify-center size-10 rounded-full hover:bg-gray-50 cursor-pointer">
+          <img data-icon-open src="https://ig.earndyd.gov.bd/dist/images/svg/hamburger.svg" alt="" class="size-6">
+          <svg data-icon-close class="size-6 hidden" fill="none" stroke="#1f2a37" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div id="mobile-nav-drawer" hidden class="desktop:hidden absolute top-full left-0 right-0 bg-white shadow-xl border-t border-gray-100 z-50">
+        <div class="px-5">
+          <a href="innovation-grant.html" class="block py-4 font-bold text-base text-[#434343] border-b border-[#f5f5f5]">ইনোভেশন গ্রান্ট হোম</a>
+          <a href="proposal-registration.html" aria-current="page" class="block py-4 font-bold text-base text-[#046c4e] border-b border-[#f5f5f5]">প্রস্তাবনা জমা দিন</a>
+          <a href="proposal-tracking.html" class="block py-4 font-bold text-base text-[#434343] border-b border-[#f5f5f5]">প্রস্তাবনা ট্র্যাকিং</a>
+          <a href="office-location.html" class="block py-4 font-bold text-base text-[#434343] border-b border-[#f5f5f5]">অফিস লোকেশন</a>
+          <a href="grievance-submission.html" class="block py-4 font-bold text-base text-[#434343] border-b border-[#f5f5f5]">অভিযোগ দাখিল</a>
+        </div>
+        <div class="flex flex-col gap-3 px-5 py-4">
+          <a href="https://www.earndyd.gov.bd/" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center h-11 rounded-lg font-bold text-sm text-white bg-[#046c4e]">EARN পোর্টাল</a>
+          <a href="https://ims.earndyd.gov.bd" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center border border-[#eca306] text-[#723811] font-bold text-sm h-11 rounded-lg">লগ ইন</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Red Warning Bar -->
+  <div role="region" aria-label="জরুরি সতর্কতা" class="bg-[#9b2a24] text-white text-[13px] sm:text-[14.5px] leading-relaxed font-semibold text-center px-4 py-2.5">
+    <p class="max-w-[1188px] mx-auto">
+      ⚠ সতর্কতা: IG প্রস্তাব দাখিল সম্পূর্ণ অনলাইনে ও বিনামূল্যে। কারিগরি সহায়তা: হেল্পলাইন 09606777788 · WhatsApp 01713239003 (শুধু বার্তা/Message) · অভিযোগ: দুদক 106 বা <a href="grievance-submission.html" class="underline hover:text-amber-200">EARN পোর্টাল</a>। <a href="https://ig.earndyd.gov.bd/media/tpkklt2r/ig-no-payment-notice-2026-11-22.pdf" target="_blank" rel="noopener noreferrer" class="underline hover:text-amber-200 whitespace-nowrap">বিস্তারিত →</a>
+    </p>
+  </div>
+
+  <!-- Green Hero Banner -->
+  <section class="relative bg-[#0e2c1d] text-white overflow-hidden">
+    <img
+      src="https://ig.earndyd.gov.bd/dist/images/proposal-resume-hero.png"
+      alt=""
+      aria-hidden="true"
+      class="absolute inset-0 size-full object-cover object-right opacity-85"
+    >
+    <div class="absolute inset-0 bg-gradient-to-r from-[#082416]/95 via-[#0b331f]/80 to-[#0e2c1d]/30" aria-hidden="true"></div>
+
+    <div class="relative z-10 mx-auto w-full max-w-[1188px] px-4 py-12 sm:py-16 lg:min-h-[280px] flex flex-col justify-center">
+      <div class="max-w-xl flex flex-col gap-3">
+        <h1 class="font-heading text-2xl sm:text-4xl font-bold leading-tight text-white">
+          ইনোভেশন গ্রান্টের জন্য আবেদন
+        </h1>
+        <p class="text-sm sm:text-base leading-relaxed text-emerald-50/95">
+          ইনোভেশন গ্রান্ট এমন উদ্ভাবনী, অন্তর্ভুক্তিমূলক এবং সম্প্রসারণযোগ্য উদ্যোগকে সহায়তা করে, যা তরুণদের কর্মসংস্থানের সুযোগ বৃদ্ধি করে। বিশেষ অগ্রাধিকার দেওয়া হয় ভৌগোলিক, লিঙ্গভিত্তিক এবং সামাজিক প্রতিবন্ধকতার সম্মুখীন সুবিধাবঞ্চিত জনগোষ্ঠীকে।
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Registration Card -->
+  <main class="flex-1 py-10 sm:py-14 px-4">
+    <div class="max-w-2xl mx-auto bg-white rounded-xl shadow-[0px_1px_8px_rgba(0,0,0,0.08)] border border-gray-100 p-6 sm:p-8 lg:p-10">
+      <h2 class="font-heading text-xl sm:text-2xl font-bold text-gray-900">প্রাথমিক নিবন্ধন</h2>
+      <p class="text-sm leading-relaxed text-gray-600 mt-2 mb-6">
+        তিনটি তথ্য দিয়ে নিবন্ধন করলে একটি ট্র্যাকিং আইডি পাবেন। এই আইডি ও নিবন্ধিত মোবাইল/ই-মেইল দিয়ে যেকোনো সময় সংরক্ষিত খসড়ায় ফিরতে পারবেন; কোনো পাসওয়ার্ড নেই।
+      </p>
+
+      <!-- Live Feedback Region -->
+      <div id="register-status" role="status" aria-live="polite" hidden class="mb-6 rounded-xl border border-emerald-300 bg-emerald-50 p-4 text-emerald-900"></div>
+
+      <form id="proposal-register-form" action="#" method="POST" novalidate class="flex flex-col gap-5">
+        <!-- 0.01 Organisation Name -->
+        <div class="flex flex-col gap-1.5">
+          <label for="orgName" class="text-sm font-semibold text-gray-800">
+            ০.০১ সংস্থার নাম (বাংলা) <span class="text-red-600" aria-hidden="true">*</span>
+          </label>
+          <input
+            type="text"
+            id="orgName"
+            name="orgName"
+            required
+            autocomplete="organization"
+            enterkeyhint="next"
+            aria-describedby="orgName-hint orgName-error"
+            data-required-msg="অনুগ্রহ করে সংস্থার নাম (বাংলায়) লিখুন।"
+            class="w-full rounded-lg border border-gray-300 px-3.5 py-2.5 text-gray-900 focus:border-[#fdb913] focus:ring-2 focus:ring-[#fdb913]/30 focus:outline-none transition"
+          >
+          <p id="orgName-hint" class="text-xs text-gray-500">নিবন্ধন সনদে যেভাবে আছে হুবহু সেভাবে লিখুন।</p>
+          <p id="orgName-error" class="hidden text-xs font-medium text-red-600"></p>
+        </div>
+
+        <!-- Mobile Operator -->
+        <div class="flex flex-col gap-1.5">
+          <label for="phoneOperatorId" class="text-sm font-semibold text-gray-800">
+            মোবাইল অপারেটর <span class="text-red-600" aria-hidden="true">*</span>
+          </label>
+          <select
+            id="phoneOperatorId"
+            name="phoneOperatorId"
+            required
+            aria-describedby="phoneOperatorId-error"
+            data-required-msg="অনুগ্রহ করে মোবাইল অপারেটর নির্বাচন করুন।"
+            class="w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5 text-gray-900 focus:border-[#fdb913] focus:ring-2 focus:ring-[#fdb913]/30 focus:outline-none transition"
+          >
+            <option value="">— নির্বাচন করুন —</option>
+            <option value="257">গ্রামীণফোন</option>
+            <option value="258">রবি</option>
+            <option value="259">বাংলালিংক</option>
+            <option value="260">টেলিটক</option>
+            <option value="261">সার্কেল</option>
+          </select>
+          <p id="phoneOperatorId-error" class="hidden text-xs font-medium text-red-600"></p>
+        </div>
+
+        <!-- 0.02 Registered Mobile Number -->
+        <div class="flex flex-col gap-1.5">
+          <label for="phone" class="text-sm font-semibold text-gray-800">
+            ০.০২ নিবন্ধিত মোবাইল নম্বর <span class="text-red-600" aria-hidden="true">*</span>
+          </label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            required
+            inputmode="numeric"
+            autocomplete="tel-national"
+            autocorrect="off"
+            spellcheck="false"
+            enterkeyhint="next"
+            placeholder="০১৭XXXXXXXX"
+            data-bd-phone
+            aria-describedby="phone-hint phone-error"
+            data-required-msg="অনুগ্রহ করে নিবন্ধিত মোবাইল নম্বর লিখুন।"
+            data-error-msg="সঠিক ১১ অঙ্কের মোবাইল নম্বর লিখুন (০১ দিয়ে শুরু)।"
+            class="w-full rounded-lg border border-gray-300 px-3.5 py-2.5 text-gray-900 focus:border-[#fdb913] focus:ring-2 focus:ring-[#fdb913]/30 focus:outline-none transition"
+          >
+          <p id="phone-hint" class="text-xs text-gray-500">১১ অঙ্ক, ০১ দিয়ে শুরু।</p>
+          <p id="phone-error" class="hidden text-xs font-medium text-red-600"></p>
+        </div>
+
+        <!-- 0.03 Registered Email -->
+        <div class="flex flex-col gap-1.5">
+          <label for="email" class="text-sm font-semibold text-gray-800">
+            ০.০৩ নিবন্ধিত ই-মেইল <span class="text-red-600" aria-hidden="true">*</span>
+          </label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            autocomplete="email"
+            autocorrect="off"
+            autocapitalize="none"
+            spellcheck="false"
+            enterkeyhint="done"
+            aria-describedby="email-hint email-error"
+            data-required-msg="অনুগ্রহ করে ই-মেইল ঠিকানা লিখুন।"
+            data-error-msg="অনুগ্রহ করে একটি বৈধ ই-মেইল ঠিকানা লিখুন।"
+            class="w-full rounded-lg border border-gray-300 px-3.5 py-2.5 text-gray-900 focus:border-[#fdb913] focus:ring-2 focus:ring-[#fdb913]/30 focus:outline-none transition"
+          >
+          <p id="email-hint" class="text-xs text-gray-500">দাখিলের রসিদ ও পিডিএফ কপি এই ঠিকানায় পাঠানো হবে।</p>
+          <p id="email-error" class="hidden text-xs font-medium text-red-600"></p>
+        </div>
+
+        <!-- Submit & Secondary Link -->
+        <div class="flex flex-col items-center gap-3 pt-3">
+          <button
+            type="submit"
+            class="inline-flex items-center justify-center gap-2 rounded-lg bg-earn-yellow-500 hover:bg-[#e5a50a] px-7 py-3 text-sm sm:text-base font-bold text-black shadow-sm transition-colors cursor-pointer min-h-[48px]"
+          >
+            <span>নিবন্ধন করে এগিয়ে যান</span>
+            <span aria-hidden="true">→</span>
+          </button>
+
+          <a href="proposal-tracking.html" class="text-sm font-semibold text-ig-yellow-900 hover:text-[#046c4e] hover:underline">
+            ইতিমধ্যে নিবন্ধন করেছেন? সংরক্ষিত খসড়া খুলুন
+          </a>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="earn-footer border-t border-gray-200 relative overflow-hidden">
+    <img src="https://ig.earndyd.gov.bd/dist/images/footer-gear.webp" alt="" aria-hidden="true" class="pointer-events-none select-none hidden md:block absolute -right-10 -bottom-8 w-80 opacity-20">
+    <div class="relative z-10 mx-auto w-full max-w-[1188px] px-4 py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div class="flex flex-col items-center md:items-start text-center md:text-left gap-3">
+        <img src="https://ig.earndyd.gov.bd/dist/images/svg/logo.svg" alt="EARN Logo" class="h-20 w-auto">
+        <div>
+          <p class="font-bold text-sm text-[#007f9a]">Economic Acceleration and Resilience for NEET</p>
+          <p class="text-xs text-[#767676] mt-0.5">ইকোনমিক অ্যাকসিলারেশন অ্যান্ড রেজিলিয়েন্স ফর নিট</p>
+        </div>
+        <div class="grid grid-cols-3 gap-3 pt-2 w-full max-w-[300px]">
+          <a href="https://moysports.gov.bd/" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center gap-1.5">
+            <span class="text-[11px] text-gray-500">উদ্যোগী মন্ত্রণালয়</span>
+            <img src="https://ig.earndyd.gov.bd/dist/images/svg/ministry-of-youth.svg" alt="যুব ও ক্রীড়া মন্ত্রণালয়" class="h-10 w-auto">
+          </a>
+          <a href="https://dyd.gov.bd/" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center gap-1.5">
+            <span class="text-[11px] text-gray-500">বাস্তবায়নকারী সংস্থা</span>
+            <img src="https://ig.earndyd.gov.bd/dist/images/svg/dyd-logo.svg" alt="যুব উন্নয়ন অধিদপ্তর" class="h-10 w-auto">
+          </a>
+          <a href="https://www.worldbank.org/" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center gap-1.5">
+            <span class="text-[11px] text-gray-500">ঋণ সহায়তায়</span>
+            <img src="https://ig.earndyd.gov.bd/dist/images/svg/world-bank.svg" alt="World Bank" class="h-10 w-auto">
+          </a>
+        </div>
+      </div>
+      <div class="flex flex-col gap-3">
+        <h3 class="font-heading text-base font-bold text-gray-900">ঠিকানা</h3>
+        <address class="not-italic text-sm leading-relaxed text-gray-600">EARN প্রকল্প<br>জাতীয় ক্রীড়া পরিষদ ভবন<br>লেভেল-১৯, ৬২/৩, পুরানা পল্টন<br>ঢাকা-১০০০</address>
+        <a href="https://www.facebook.com/EARNProjectDYD" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="inline-flex items-center justify-center size-9 rounded-md bg-gray-100 hover:bg-[#1877F2] transition-colors group">
+          <img src="https://ig.earndyd.gov.bd/dist/images/svg/social-facebook.svg" alt="Facebook" class="size-6 group-hover:brightness-0 group-hover:invert">
+        </a>
+      </div>
+      <div class="flex flex-col gap-3">
+        <h3 class="font-heading text-base font-bold text-gray-900">জরুরি লিঙ্কসমুহ</h3>
+        <ul class="flex flex-col gap-2 text-sm text-gray-600">
+          <li><a href="https://moysports.gov.bd/" target="_blank" rel="noopener noreferrer" class="hover:text-[#046c4e] hover:underline">যুব ও ক্রীড়া মন্ত্রণালয়</a></li>
+          <li><a href="https://dyd.gov.bd/" target="_blank" rel="noopener noreferrer" class="hover:text-[#046c4e] hover:underline">যুব উন্নয়ন অধিদপ্তর</a></li>
+          <li><a href="https://www.worldbank.org/" target="_blank" rel="noopener noreferrer" class="hover:text-[#046c4e] hover:underline">বিশ্ব ব্যাংক</a></li>
+          <li><a href="https://lged.gov.bd/" target="_blank" rel="noopener noreferrer" class="hover:text-[#046c4e] hover:underline">স্থানীয় সরকার প্রকৌশল অধিদপ্তর</a></li>
+          <li><span>EARN এমআইএস সাপোর্ট সেল</span></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-3 items-start">
+        <h3 class="font-heading text-base font-bold text-gray-900">আইএমএস অ্যাপ ডাউনলোড করুন</h3>
+        <a href="https://play.google.com/store/apps/details?id=bd.gov.earndyd.ims.main" target="_blank" rel="noopener noreferrer">
+          <img src="https://ig.earndyd.gov.bd/dist/images/download-app-button.webp" alt="Google Play" class="h-12 w-auto">
+        </a>
+        <div class="hidden desktop:block bg-white p-2 rounded-lg border border-gray-200 mt-1">
+          <img src="https://ig.earndyd.gov.bd/media/4ivlrgj5/playstore-apk.png" alt="Play Store QR Code" class="size-28">
+        </div>
+      </div>
+    </div>
+    <div class="earn-footer-bottom border-t border-gray-200">
+      <div class="mx-auto w-full max-w-[1188px] px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-gray-600">
+        <p>© ২০২৬ EARN প্রকল্প, যুব উন্নয়ন অধিদপ্তর, যুব ও ক্রীড়া মন্ত্রণালয়। সর্বস্বত্ব সংরক্ষিত</p>
+        <div class="flex flex-wrap items-center gap-4 sm:gap-6">
+          <a href="terms-and-conditions.html" class="hover:text-[#046c4e] hover:underline">শর্তাবলি</a>
+          <a href="security-advice.html" class="hover:text-[#046c4e] hover:underline">নিরাপত্তা পরামর্শ</a>
+          <a href="privacy-notice.html" class="hover:text-[#046c4e] hover:underline">প্রাইভেসি নোটিশ</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/portal.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const form = document.getElementById("proposal-register-form");
+      const statusBox = document.getElementById("register-status");
+      window.bindAccessibleForm(form, (formData) => {
+        const randId = "IG26-" + Math.floor(100000 + Math.random() * 900000);
+        const org = formData.get("orgName");
+        statusBox.innerHTML = `
+          <div class="flex flex-col gap-1.5">
+            <p class="font-bold text-base">✓ প্রাথমিক নিবন্ধন সফল হয়েছে (ডেমো প্রিভিউ)</p>
+            <p class="text-sm">সংস্থা: <strong>${org.replace(/</g, "&lt;")}</strong></p>
+            <p class="text-sm">আপনার ট্র্যাকিং আইডি: <code class="font-mono font-bold bg-white px-2 py-0.5 rounded border border-emerald-300">${randId}</code></p>
+            <p class="text-xs text-emerald-800 mt-1">এই ট্র্যাকিং আইডি এবং নিবন্ধিত মোবাইল/ই-মেইল সংরক্ষণ করুন এবং <a href="proposal-tracking.html" class="underline font-bold">প্রস্তাবনা ট্র্যাকিং</a> পেজ থেকে খসড়া পুনরায় খুলুন।</p>
+          </div>
+        `;
+        statusBox.hidden = false;
+        statusBox.scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+    });
+  </script>
+</body>
+</html>
